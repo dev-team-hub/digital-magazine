@@ -1,3 +1,4 @@
+import { asset } from '../lib/assets'
 
 export function IssueReaderPage() {
   return (
@@ -21,7 +22,7 @@ export function IssueReaderPage() {
               </div>
 
               <div className="aspect-[16/10] w-full rounded-sm overflow-hidden bg-light-surface-container">
-                <img src="/images/editorial/hero-architecture-travertine.jpg" alt="نمای معماری مدرن با سنگ تراورتن" className="w-full h-full object-cover" />
+                <img src={asset('images/editorial/hero-architecture-travertine.jpg')} alt="نمای معماری مدرن با سنگ تراورتن" className="w-full h-full object-cover" />
               </div>
 
               <h1 className="font-headline text-headline-md text-light-on-surface text-balance pt-1">
@@ -66,7 +67,7 @@ export function IssueReaderPage() {
               </blockquote>
 
               <div className="aspect-[16/10] w-full rounded-sm overflow-hidden bg-light-surface-container">
-                <img src="/images/editorial/contemporary-courtyard.jpg" alt="حیاط مرکزی معاصر با دیوارهای آجری" className="w-full h-full object-cover" />
+                <img src={asset('images/editorial/contemporary-courtyard.jpg')} alt="حیاط مرکزی معاصر با دیوارهای آجری" className="w-full h-full object-cover" />
               </div>
             </div>
 

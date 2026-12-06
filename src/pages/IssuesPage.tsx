@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/assets'
 
 export function IssuesPage() {
   return (
@@ -52,7 +53,7 @@ export function IssuesPage() {
           <article className="group flex flex-col justify-between gap-gutter-md">
             <Link to="/issues/12" className="block">
               <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[10px_14px_28px_rgba(17,17,17,0.14),-2px_0_6px_rgba(17,17,17,0.06)] group-hover:-translate-y-1.5 transition-transform duration-surface-enter">
-                <img src="/images/covers/cover-issue-12.jpg" alt="جلد شماره ۱۲ مجله نمونه" className="w-full h-full object-cover" />
+                <img src={asset('images/covers/cover-issue-12.jpg')} alt="جلد شماره ۱۲ مجله نمونه" className="w-full h-full object-cover" />
               </div>
               <div className="mt-gutter-md flex flex-col gap-gutter-xs">
                 <div className="flex items-center justify-between gap-gutter-sm">
@@ -76,7 +77,7 @@ export function IssuesPage() {
           <article className="group flex flex-col justify-between gap-gutter-md">
             <Link to="/issues" className="block">
               <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[10px_14px_28px_rgba(17,17,17,0.14),-2px_0_6px_rgba(17,17,17,0.06)] group-hover:-translate-y-1.5 transition-transform duration-surface-enter">
-                <img src="/images/covers/cover-issue-11.jpg" alt="جلد شماره ۱۱ مجله نمونه" className="w-full h-full object-cover" />
+                <img src={asset('images/covers/cover-issue-11.jpg')} alt="جلد شماره ۱۱ مجله نمونه" className="w-full h-full object-cover" />
               </div>
               <div className="mt-gutter-md flex flex-col gap-gutter-xs">
                 <div className="flex items-center justify-between gap-gutter-sm">
@@ -100,7 +101,7 @@ export function IssuesPage() {
           <article className="group flex flex-col justify-between gap-gutter-md">
             <Link to="/issues" className="block">
               <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[10px_14px_28px_rgba(17,17,17,0.14),-2px_0_6px_rgba(17,17,17,0.06)] group-hover:-translate-y-1.5 transition-transform duration-surface-enter">
-                <img src="/images/covers/cover-issue-10.jpg" alt="جلد شماره ۱۰ مجله نمونه" className="w-full h-full object-cover" />
+                <img src={asset('images/covers/cover-issue-10.jpg')} alt="جلد شماره ۱۰ مجله نمونه" className="w-full h-full object-cover" />
               </div>
               <div className="mt-gutter-md flex flex-col gap-gutter-xs">
                 <div className="flex items-center justify-between gap-gutter-sm">
@@ -124,7 +125,7 @@ export function IssuesPage() {
           <article className="group flex flex-col justify-between gap-gutter-md">
             <Link to="/issues" className="block">
               <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[10px_14px_28px_rgba(17,17,17,0.14),-2px_0_6px_rgba(17,17,17,0.06)] group-hover:-translate-y-1.5 transition-transform duration-surface-enter">
-                <img src="/images/covers/cover-issue-09.jpg" alt="جلد شماره ۹ مجله نمونه" className="w-full h-full object-cover" />
+                <img src={asset('images/covers/cover-issue-09.jpg')} alt="جلد شماره ۹ مجله نمونه" className="w-full h-full object-cover" />
               </div>
               <div className="mt-gutter-md flex flex-col gap-gutter-xs">
                 <div className="flex items-center justify-between gap-gutter-sm">
@@ -148,7 +149,7 @@ export function IssuesPage() {
           <article className="group flex flex-col justify-between gap-gutter-md">
             <Link to="/issues" className="block">
               <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[10px_14px_28px_rgba(17,17,17,0.14),-2px_0_6px_rgba(17,17,17,0.06)] group-hover:-translate-y-1.5 transition-transform duration-surface-enter">
-                <img src="/images/covers/cover-issue-08.jpg" alt="جلد شماره ۸ مجله نمونه" className="w-full h-full object-cover" />
+                <img src={asset('images/covers/cover-issue-08.jpg')} alt="جلد شماره ۸ مجله نمونه" className="w-full h-full object-cover" />
               </div>
               <div className="mt-gutter-md flex flex-col gap-gutter-xs">
                 <div className="flex items-center justify-between gap-gutter-sm">
@@ -172,7 +173,7 @@ export function IssuesPage() {
           <article className="group flex flex-col justify-between gap-gutter-md">
             <Link to="/issues" className="block">
               <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[10px_14px_28px_rgba(17,17,17,0.14),-2px_0_6px_rgba(17,17,17,0.06)] group-hover:-translate-y-1.5 transition-transform duration-surface-enter">
-                <img src="/images/covers/cover-issue-07.jpg" alt="جلد شماره ۷ مجله نمونه" className="w-full h-full object-cover" />
+                <img src={asset('images/covers/cover-issue-07.jpg')} alt="جلد شماره ۷ مجله نمونه" className="w-full h-full object-cover" />
               </div>
               <div className="mt-gutter-md flex flex-col gap-gutter-xs">
                 <div className="flex items-center justify-between gap-gutter-sm">
@@ -196,7 +197,7 @@ export function IssuesPage() {
           <article className="group flex flex-col justify-between gap-gutter-md">
             <Link to="/issues" className="block">
               <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[10px_14px_28px_rgba(17,17,17,0.14),-2px_0_6px_rgba(17,17,17,0.06)] group-hover:-translate-y-1.5 transition-transform duration-surface-enter">
-                <img src="/images/covers/cover-issue-06.jpg" alt="جلد شماره ۶ مجله نمونه" className="w-full h-full object-cover" />
+                <img src={asset('images/covers/cover-issue-06.jpg')} alt="جلد شماره ۶ مجله نمونه" className="w-full h-full object-cover" />
               </div>
               <div className="mt-gutter-md flex flex-col gap-gutter-xs">
                 <div className="flex items-center justify-between gap-gutter-sm">
@@ -220,7 +221,7 @@ export function IssuesPage() {
           <article className="group flex flex-col justify-between gap-gutter-md">
             <Link to="/issues" className="block">
               <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[10px_14px_28px_rgba(17,17,17,0.14),-2px_0_6px_rgba(17,17,17,0.06)] group-hover:-translate-y-1.5 transition-transform duration-surface-enter">
-                <img src="/images/covers/cover-issue-05.jpg" alt="جلد شماره ۵ مجله نمونه" className="w-full h-full object-cover" />
+                <img src={asset('images/covers/cover-issue-05.jpg')} alt="جلد شماره ۵ مجله نمونه" className="w-full h-full object-cover" />
               </div>
               <div className="mt-gutter-md flex flex-col gap-gutter-xs">
                 <div className="flex items-center justify-between gap-gutter-sm">

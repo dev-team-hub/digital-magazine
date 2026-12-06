@@ -37,6 +37,15 @@ npm run preview
 
 Mobile mockups `_15`–`_18` are merged into responsive layout + mobile nav drawer (from `_16`). Original HTML lives in `legacy-html/`.
 
+## GitHub Pages
+
+The site is built for project Pages at `/digital-magazine/` (`vite.config.ts` `base`).
+
+1. Push to `main` — `.github/workflows/deploy-pages.yml` builds and deploys `dist`.
+2. In the repo **Settings → Pages**, set **Source** to **GitHub Actions** (not “Deploy from a branch”).
+
+Serving the repo root without a build leaves a blank page (`index.html` points at `/src/main.tsx`).
+
 ## Netlify
 
 `netlify.toml` publishes `dist` with an SPA fallback rewrite. Node was installed via nvm if system Node is missing.

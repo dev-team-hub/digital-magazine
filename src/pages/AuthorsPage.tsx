@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/assets'
 
 export function AuthorsPage() {
   return (
@@ -30,7 +31,7 @@ export function AuthorsPage() {
           {/* Author 1 */}
           <Link to="/authors/mahsa-rezaei" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/mahsa-rezaei.jpg" alt="مهسا رضایی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/mahsa-rezaei.jpg')} alt="مهسا رضایی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">مهسا رضایی</h2>
                 <span className="font-label text-label-md text-light-primary">سردبیر</span>
@@ -47,7 +48,7 @@ export function AuthorsPage() {
           {/* Author 2 */}
           <Link to="/authors" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/amirhossein-naderi.jpg" alt="امیرحسین نادری" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/amirhossein-naderi.jpg')} alt="امیرحسین نادری" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">امیرحسین نادری</h2>
                 <span className="font-label text-label-md text-light-primary">دبیر بخش فناوری</span>
@@ -64,7 +65,7 @@ export function AuthorsPage() {
           {/* Author 3 */}
           <Link to="/authors" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/bahram-farhadi.jpg" alt="دکتر بهرام فرهادی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/bahram-farhadi.jpg')} alt="دکتر بهرام فرهادی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">دکتر بهرام فرهادی</h2>
                 <span className="font-label text-label-md text-light-primary">دبیر بخش علم</span>
@@ -81,7 +82,7 @@ export function AuthorsPage() {
           {/* Author 4 */}
           <Link to="/authors" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/negar-sharifi.jpg" alt="نگار شریفی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/negar-sharifi.jpg')} alt="نگار شریفی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">نگار شریفی</h2>
                 <span className="font-label text-label-md text-light-primary">منتقد هنر و معماری</span>
@@ -98,7 +99,7 @@ export function AuthorsPage() {
           {/* Author 5 */}
           <Link to="/authors" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/keyvan-maghsoudi.jpg" alt="کیوان مقصودی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/keyvan-maghsoudi.jpg')} alt="کیوان مقصودی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">کیوان مقصودی</h2>
                 <span className="font-label text-label-md text-light-primary">تحلیل‌گر اقتصاد</span>
@@ -115,7 +116,7 @@ export function AuthorsPage() {
           {/* Author 6 */}
           <a href="#author-6" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/shirin-tehrani.jpg" alt="دکتر شیرین تهرانی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/shirin-tehrani.jpg')} alt="دکتر شیرین تهرانی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">دکتر شیرین تهرانی</h2>
                 <span className="font-label text-label-md text-light-primary">دبیر بخش سلامت</span>
@@ -132,7 +133,7 @@ export function AuthorsPage() {
           {/* Author 7 */}
           <a href="#author-7" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/pouya-rastgar.jpg" alt="پویا رستگار" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/pouya-rastgar.jpg')} alt="پویا رستگار" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">پویا رستگار</h2>
                 <span className="font-label text-label-md text-light-primary">نویسنده مهمان</span>
@@ -149,7 +150,7 @@ export function AuthorsPage() {
           {/* Author 8 */}
           <a href="#author-8" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/parvin-bahrami.jpg" alt="پروین بهرامی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/parvin-bahrami.jpg')} alt="پروین بهرامی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">پروین بهرامی</h2>
                 <span className="font-label text-label-md text-light-primary">منتقد ادبی</span>
@@ -166,7 +167,7 @@ export function AuthorsPage() {
           {/* Author 9 */}
           <a href="#author-9" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/sina-momeni.jpg" alt="سینا مومنی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/sina-momeni.jpg')} alt="سینا مومنی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">سینا مومنی</h2>
                 <span className="font-label text-label-md text-light-primary">عکاس و سفرنامه‌نویس</span>
@@ -183,7 +184,7 @@ export function AuthorsPage() {
           {/* Author 10 */}
           <a href="#author-10" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/niloufar-asadi.jpg" alt="نیلوفر اسدی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/niloufar-asadi.jpg')} alt="نیلوفر اسدی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">نیلوفر اسدی</h2>
                 <span className="font-label text-label-md text-light-primary">پژوهشگر هوش مصنوعی</span>
@@ -200,7 +201,7 @@ export function AuthorsPage() {
           {/* Author 11 */}
           <a href="#author-11" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/farhad-kiani.jpg" alt="فرهاد کیانی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/farhad-kiani.jpg')} alt="فرهاد کیانی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">فرهاد کیانی</h2>
                 <span className="font-label text-label-md text-light-primary">نویسنده مهمان</span>
@@ -217,7 +218,7 @@ export function AuthorsPage() {
           {/* Author 12 */}
           <a href="#author-12" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(17,17,17,0.08)] hover:border-light-primary transition-[transform,box-shadow,border-color] duration-state-change p-gutter-lg flex flex-col items-center text-center justify-between gap-gutter-md h-full">
             <div className="flex flex-col items-center gap-gutter-sm">
-              <img src="/images/authors/sara-kazemi.jpg" alt="سارا کاظمی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
+              <img src={asset('images/authors/sara-kazemi.jpg')} alt="سارا کاظمی" className="w-20 h-20 rounded-full object-cover border border-light-outline-variant" />
               <div className="flex flex-col gap-0.5">
                 <h2 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">سارا کاظمی</h2>
                 <span className="font-label text-label-md text-light-primary">دبیر سبک زندگی</span>

@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/assets'
 
 export function IssueDetailPage() {
   return (
@@ -19,7 +20,7 @@ export function IssueDetailPage() {
           {/* Right in RTL: Large Magazine Cover (3:4) with realistic shadow */}
           <div className="md:col-span-5 flex justify-center">
             <div className="w-72 sm:w-80 aspect-[3/4] rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[16px_22px_40px_rgba(17,17,17,0.18),-4px_0_10px_rgba(17,17,17,0.06)]">
-              <img src="/images/covers/cover-issue-12.jpg" alt="جلد شماره ۱۲ مجله نمونه" className="w-full h-full object-cover" />
+              <img src={asset('images/covers/cover-issue-12.jpg')} alt="جلد شماره ۱۲ مجله نمونه" className="w-full h-full object-cover" />
             </div>
           </div>
 
@@ -82,7 +83,7 @@ export function IssueDetailPage() {
           <Link to="/articles/tehran-urban-space" className="group flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
             <div className="flex items-center gap-gutter-md min-w-0 flex-1">
               <span className="font-headline text-headline-sm text-light-primary w-8 shrink-0 tabular-nums">۰۱</span>
-              <img src="/images/editorial/hero-architecture-travertine.jpg" alt="نمای معماری مدرن با سنگ تراورتن" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/hero-architecture-travertine.jpg')} alt="نمای معماری مدرن با سنگ تراورتن" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col gap-0.5 min-w-0">
                 <h3 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change truncate">
                   بازخوانی فضای شهری تهران؛ از معماری آجری تا موزه‌های معاصر
@@ -100,7 +101,7 @@ export function IssueDetailPage() {
           <Link to="/articles" className="group flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
             <div className="flex items-center gap-gutter-md min-w-0 flex-1">
               <span className="font-headline text-headline-sm text-light-primary w-8 shrink-0 tabular-nums">۰۲</span>
-              <img src="/images/editorial/chip-optical-prism.jpg" alt="تراشه پردازنده نوری" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/chip-optical-prism.jpg')} alt="تراشه پردازنده نوری" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col gap-0.5 min-w-0">
                 <h3 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change truncate">
                   انقلاب پردازنده‌های نوری در محاسبات هوش مصنوعی نسل آینده
@@ -118,7 +119,7 @@ export function IssueDetailPage() {
           <Link to="/articles" className="group flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
             <div className="flex items-center gap-gutter-md min-w-0 flex-1">
               <span className="font-headline text-headline-sm text-light-primary w-8 shrink-0 tabular-nums">۰۳</span>
-              <img src="/images/editorial/manuscripts-pottery.jpg" alt="نسخه‌های خطی و سفال" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/manuscripts-pottery.jpg')} alt="نسخه‌های خطی و سفال" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col gap-0.5 min-w-0">
                 <h3 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change truncate">
                   دیجیتالی‌سازی نسخه‌های خطی و حفاظت از میراث مکتوب
@@ -136,7 +137,7 @@ export function IssueDetailPage() {
           <Link to="/articles" className="group flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
             <div className="flex items-center gap-gutter-md min-w-0 flex-1">
               <span className="font-headline text-headline-sm text-light-primary w-8 shrink-0 tabular-nums">۰۴</span>
-              <img src="/images/editorial/observatory-dome.jpg" alt="گنبد رصدخانه" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/observatory-dome.jpg')} alt="گنبد رصدخانه" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col gap-0.5 min-w-0">
                 <h3 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change truncate">
                   پژوهش‌های تازه رصدخانه ملی در شناخت سیارات فراخورشیدی
@@ -154,7 +155,7 @@ export function IssueDetailPage() {
           <Link to="/articles" className="group flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
             <div className="flex items-center gap-gutter-md min-w-0 flex-1">
               <span className="font-headline text-headline-sm text-light-primary w-8 shrink-0 tabular-nums">۰۵</span>
-              <img src="/images/editorial/modern-tram.jpg" alt="تراموای شهری مدرن" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/modern-tram.jpg')} alt="تراموای شهری مدرن" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col gap-0.5 min-w-0">
                 <h3 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change truncate">
                   حمل‌ونقل هوشمند و آینده تردد پاک در کلان‌شهرها
@@ -172,7 +173,7 @@ export function IssueDetailPage() {
           <Link to="/articles" className="group flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
             <div className="flex items-center gap-gutter-md min-w-0 flex-1">
               <span className="font-headline text-headline-sm text-light-primary w-8 shrink-0 tabular-nums">۰۶</span>
-              <img src="/images/editorial/yazd-badgirs-sunset.jpg" alt="بادگیرهای یزد در غروب" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/yazd-badgirs-sunset.jpg')} alt="بادگیرهای یزد در غروب" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col gap-0.5 min-w-0">
                 <h3 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change truncate">
                   سفرنامه یزد؛ درس‌هایی از معماری کویر برای گرمایش جهانی
@@ -190,7 +191,7 @@ export function IssueDetailPage() {
           <Link to="/articles" className="group flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
             <div className="flex items-center gap-gutter-md min-w-0 flex-1">
               <span className="font-headline text-headline-sm text-light-primary w-8 shrink-0 tabular-nums">۰۷</span>
-              <img src="/images/editorial/solar-panels-field.jpg" alt="صفحات خورشیدی" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/solar-panels-field.jpg')} alt="صفحات خورشیدی" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col gap-0.5 min-w-0">
                 <h3 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change truncate">
                   سرمایه‌گذاری در انرژی‌های تجدیدپذیر و آینده صنعت برق
@@ -208,7 +209,7 @@ export function IssueDetailPage() {
           <Link to="/articles" className="group flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
             <div className="flex items-center gap-gutter-md min-w-0 flex-1">
               <span className="font-headline text-headline-sm text-light-primary w-8 shrink-0 tabular-nums">۰۸</span>
-              <img src="/images/editorial/wooden-concert-hall.jpg" alt="تالار کنسرت با طراحی آکوستیک" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/wooden-concert-hall.jpg')} alt="تالار کنسرت با طراحی آکوستیک" className="w-16 h-12 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col gap-0.5 min-w-0">
                 <h3 className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change truncate">
                   تأثیر معماری آکوستیک و سکوت شهری بر سلامت روان
@@ -246,7 +247,7 @@ export function IssueDetailPage() {
           {/* Issue 11 */}
           <Link to="/issues" className="group flex flex-col gap-gutter-sm">
             <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[8px_12px_24px_rgba(17,17,17,0.12),-2px_0_6px_rgba(17,17,17,0.05)] group-hover:-translate-y-1 transition-transform duration-surface-enter">
-              <img src="/images/covers/cover-issue-11.jpg" alt="جلد شماره ۱۱ مجله نمونه" className="w-full h-full object-cover" />
+              <img src={asset('images/covers/cover-issue-11.jpg')} alt="جلد شماره ۱۱ مجله نمونه" className="w-full h-full object-cover" />
             </div>
             <div className="flex items-center justify-between gap-gutter-xs pt-1">
               <span className="font-label text-label-md text-light-primary tabular-nums">شماره ۱۱</span>
@@ -260,7 +261,7 @@ export function IssueDetailPage() {
           {/* Issue 10 */}
           <Link to="/issues" className="group flex flex-col gap-gutter-sm">
             <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[8px_12px_24px_rgba(17,17,17,0.12),-2px_0_6px_rgba(17,17,17,0.05)] group-hover:-translate-y-1 transition-transform duration-surface-enter">
-              <img src="/images/covers/cover-issue-10.jpg" alt="جلد شماره ۱۰ مجله نمونه" className="w-full h-full object-cover" />
+              <img src={asset('images/covers/cover-issue-10.jpg')} alt="جلد شماره ۱۰ مجله نمونه" className="w-full h-full object-cover" />
             </div>
             <div className="flex items-center justify-between gap-gutter-xs pt-1">
               <span className="font-label text-label-md text-light-primary tabular-nums">شماره ۱۰</span>
@@ -274,7 +275,7 @@ export function IssueDetailPage() {
           {/* Issue 9 */}
           <Link to="/issues" className="group flex flex-col gap-gutter-sm">
             <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[8px_12px_24px_rgba(17,17,17,0.12),-2px_0_6px_rgba(17,17,17,0.05)] group-hover:-translate-y-1 transition-transform duration-surface-enter">
-              <img src="/images/covers/cover-issue-09.jpg" alt="جلد شماره ۹ مجله نمونه" className="w-full h-full object-cover" />
+              <img src={asset('images/covers/cover-issue-09.jpg')} alt="جلد شماره ۹ مجله نمونه" className="w-full h-full object-cover" />
             </div>
             <div className="flex items-center justify-between gap-gutter-xs pt-1">
               <span className="font-label text-label-md text-light-primary tabular-nums">شماره ۹</span>
@@ -288,7 +289,7 @@ export function IssueDetailPage() {
           {/* Issue 8 */}
           <Link to="/issues" className="group flex flex-col gap-gutter-sm">
             <div className="aspect-[3/4] w-full rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[8px_12px_24px_rgba(17,17,17,0.12),-2px_0_6px_rgba(17,17,17,0.05)] group-hover:-translate-y-1 transition-transform duration-surface-enter">
-              <img src="/images/covers/cover-issue-08.jpg" alt="جلد شماره ۸ مجله نمونه" className="w-full h-full object-cover" />
+              <img src={asset('images/covers/cover-issue-08.jpg')} alt="جلد شماره ۸ مجله نمونه" className="w-full h-full object-cover" />
             </div>
             <div className="flex items-center justify-between gap-gutter-xs pt-1">
               <span className="font-label text-label-md text-light-primary tabular-nums">شماره ۸</span>

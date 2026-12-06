@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/assets'
 
 export function HomePage() {
   return (
@@ -14,7 +15,7 @@ export function HomePage() {
             {/* COMPONENT: card-featured-hero */}
             <Link to="/articles/tehran-urban-space" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change ease-state-change overflow-hidden flex flex-col h-full">
               <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-                <img src="/images/editorial/hero-architecture-travertine.jpg" alt="نمای معماری مدرن با سنگ تراورتن و نور طبیعی خورشید" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+                <img src={asset('images/editorial/hero-architecture-travertine.jpg')} alt="نمای معماری مدرن با سنگ تراورتن و نور طبیعی خورشید" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
               </div>
               <div className="p-gutter-xl flex flex-col justify-between gap-gutter-lg flex-1">
                 <div className="flex flex-col gap-gutter-md">
@@ -29,7 +30,7 @@ export function HomePage() {
 
                 <div className="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
                   <div className="flex items-center gap-gutter-sm">
-                    <img src="/images/authors/mahsa-rezaei.jpg" alt="مهسا رضایی" className="w-10 h-10 rounded-full object-cover border border-light-outline-variant" />
+                    <img src={asset('images/authors/mahsa-rezaei.jpg')} alt="مهسا رضایی" className="w-10 h-10 rounded-full object-cover border border-light-outline-variant" />
                     <div className="flex flex-col">
                       <span className="font-label text-label-lg text-light-on-surface">مهسا رضایی</span>
                       <span className="font-label text-label-md text-light-on-surface-variant">سردبیر فرهنگ و هنر</span>
@@ -52,7 +53,7 @@ export function HomePage() {
           <div className="lg:col-span-4 flex flex-col justify-between gap-gutter-md">
             {/* Small Featured 1 */}
             <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex gap-gutter-md items-start flex-1">
-              <img src="/images/editorial/chip-optical-prism.jpg" alt="تراشه پردازنده مدرن و منشور شیشه‌ای" className="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/chip-optical-prism.jpg')} alt="تراشه پردازنده مدرن و منشور شیشه‌ای" className="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col justify-between gap-gutter-xs flex-1 h-full">
                 <div className="flex flex-col gap-gutter-xs">
                   <span className="inline-flex self-start px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">فناوری</span>
@@ -70,7 +71,7 @@ export function HomePage() {
 
             {/* Small Featured 2 */}
             <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex gap-gutter-md items-start flex-1">
-              <img src="/images/editorial/manuscripts-pottery.jpg" alt="سفال‌های سنتی ایرانی و نسخه‌های خطی" className="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/manuscripts-pottery.jpg')} alt="سفال‌های سنتی ایرانی و نسخه‌های خطی" className="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col justify-between gap-gutter-xs flex-1 h-full">
                 <div className="flex flex-col gap-gutter-xs">
                   <span className="inline-flex self-start px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">فرهنگ</span>
@@ -88,7 +89,7 @@ export function HomePage() {
 
             {/* Small Featured 3 */}
             <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex gap-gutter-md items-start flex-1">
-              <img src="/images/editorial/observatory-dome.jpg" alt="گنبد رصدخانه در آسمان گرگ‌ومیش" className="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container" />
+              <img src={asset('images/editorial/observatory-dome.jpg')} alt="گنبد رصدخانه در آسمان گرگ‌ومیش" className="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container" />
               <div className="flex flex-col justify-between gap-gutter-xs flex-1 h-full">
                 <div className="flex flex-col gap-gutter-xs">
                   <span className="inline-flex self-start px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">علم</span>
@@ -119,7 +120,7 @@ export function HomePage() {
           {/* Magazine Cover with slight 3D shadow */}
           <div className="md:col-span-4 flex justify-center">
             <div className="relative w-60 aspect-[3/4] rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[14px_18px_36px_rgba(17,17,17,0.16),-3px_0_8px_rgba(17,17,17,0.06)]">
-              <img src="/images/covers/cover-issue-12.jpg" alt="جلد شماره ۱۲ مجله نمونه" className="w-full h-full object-cover" />
+              <img src={asset('images/covers/cover-issue-12.jpg')} alt="جلد شماره ۱۲ مجله نمونه" className="w-full h-full object-cover" />
             </div>
           </div>
 
@@ -176,7 +177,7 @@ export function HomePage() {
           {/* Article 1 */}
           <Link to="/articles/tehran-urban-space" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/modern-tram.jpg" alt="تراموای شهری مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/modern-tram.jpg')} alt="تراموای شهری مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -195,7 +196,7 @@ export function HomePage() {
           {/* Article 2 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/library-reading-hall.jpg" alt="سالن مطالعه کتابخانه با نور خورشید" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/library-reading-hall.jpg')} alt="سالن مطالعه کتابخانه با نور خورشید" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -214,7 +215,7 @@ export function HomePage() {
           {/* Article 3 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/science-lab.jpg" alt="آزمایشگاه علمی مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/science-lab.jpg')} alt="آزمایشگاه علمی مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -233,7 +234,7 @@ export function HomePage() {
           {/* Article 4 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/concrete-clay-stairs.jpg" alt="پله‌های بتنی و دیوار سفالی در نور آفتاب" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/concrete-clay-stairs.jpg')} alt="پله‌های بتنی و دیوار سفالی در نور آفتاب" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -252,7 +253,7 @@ export function HomePage() {
           {/* Article 5 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/yazd-badgirs-sunset.jpg" alt="بادگیرهای یزد در ساعت طلایی غروب" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/yazd-badgirs-sunset.jpg')} alt="بادگیرهای یزد در ساعت طلایی غروب" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -271,7 +272,7 @@ export function HomePage() {
           {/* Article 6 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/pottery-atelier.jpg" alt="کارگاه مجسمه‌سازی و سفال" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/pottery-atelier.jpg')} alt="کارگاه مجسمه‌سازی و سفال" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -290,7 +291,7 @@ export function HomePage() {
           {/* Article 7 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/coffee-notebook.jpg" alt="فنجان قهوه و دفترچه یادداشت" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/coffee-notebook.jpg')} alt="فنجان قهوه و دفترچه یادداشت" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -309,7 +310,7 @@ export function HomePage() {
           {/* Article 8 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/solar-panels-field.jpg" alt="صفحات خورشیدی در دشت آفتابی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/solar-panels-field.jpg')} alt="صفحات خورشیدی در دشت آفتابی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -328,7 +329,7 @@ export function HomePage() {
           {/* Article 9 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/wooden-concert-hall.jpg" alt="تالار کنسرت با طراحی آکوستیک چوبی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/wooden-concert-hall.jpg')} alt="تالار کنسرت با طراحی آکوستیک چوبی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -434,7 +435,7 @@ export function HomePage() {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-lg">
           {/* Author 1 */}
           <Link to="/authors/mahsa-rezaei" className="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
-            <img src="/images/authors/mahsa-rezaei.jpg" alt="مهسا رضایی" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
+            <img src={asset('images/authors/mahsa-rezaei.jpg')} alt="مهسا رضایی" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
             <div className="flex flex-col gap-0.5">
               <span className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">مهسا رضایی</span>
               <span className="font-body text-body-md text-light-on-surface-variant">سردبیر فرهنگ و هنر</span>
@@ -443,7 +444,7 @@ export function HomePage() {
 
           {/* Author 2 */}
           <Link to="/authors" className="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
-            <img src="/images/authors/amirhossein-naderi.jpg" alt="امیرحسین نادری" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
+            <img src={asset('images/authors/amirhossein-naderi.jpg')} alt="امیرحسین نادری" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
             <div className="flex flex-col gap-0.5">
               <span className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">امیرحسین نادری</span>
               <span className="font-body text-body-md text-light-on-surface-variant">دبیر بخش فناوری</span>
@@ -452,7 +453,7 @@ export function HomePage() {
 
           {/* Author 3 */}
           <Link to="/authors" className="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
-            <img src="/images/authors/bahram-farhadi.jpg" alt="دکتر بهرام فرهادی" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
+            <img src={asset('images/authors/bahram-farhadi.jpg')} alt="دکتر بهرام فرهادی" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
             <div className="flex flex-col gap-0.5">
               <span className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">دکتر بهرام فرهادی</span>
               <span className="font-body text-body-md text-light-on-surface-variant">پژوهشگر و نویسنده علمی</span>
@@ -461,7 +462,7 @@ export function HomePage() {
 
           {/* Author 4 */}
           <Link to="/authors" className="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
-            <img src="/images/authors/negar-sharifi.jpg" alt="نگار شریفی" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
+            <img src={asset('images/authors/negar-sharifi.jpg')} alt="نگار شریفی" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
             <div className="flex flex-col gap-0.5">
               <span className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">نگار شریفی</span>
               <span className="font-body text-body-md text-light-on-surface-variant">منتقد معماری و سفر</span>
@@ -470,7 +471,7 @@ export function HomePage() {
 
           {/* Author 5 */}
           <Link to="/authors" className="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
-            <img src="/images/authors/keyvan-maghsoudi.jpg" alt="کیوان مقصودی" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
+            <img src={asset('images/authors/keyvan-maghsoudi.jpg')} alt="کیوان مقصودی" className="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change" />
             <div className="flex flex-col gap-0.5">
               <span className="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change">کیوان مقصودی</span>
               <span className="font-body text-body-md text-light-on-surface-variant">تحلیل‌گر اقتصاد و صنعت</span>

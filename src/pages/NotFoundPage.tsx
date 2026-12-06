@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/assets'
 
 export function NotFoundPage() {
   return (
@@ -57,7 +58,7 @@ export function NotFoundPage() {
           {/* Suggested 1 */}
           <Link to="/search/results?q=%D9%87%D9%88%D8%B4+%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/hero-architecture-travertine.jpg" alt="نمای معماری مدرن با سنگ تراورتن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/hero-architecture-travertine.jpg')} alt="نمای معماری مدرن با سنگ تراورتن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -76,7 +77,7 @@ export function NotFoundPage() {
           {/* Suggested 2 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/chip-optical-prism.jpg" alt="تراشه پردازنده نوری" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/chip-optical-prism.jpg')} alt="تراشه پردازنده نوری" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -95,7 +96,7 @@ export function NotFoundPage() {
           {/* Suggested 3 */}
           <Link to="/categories/technology" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/yazd-badgirs-sunset.jpg" alt="بادگیرهای یزد در غروب" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/yazd-badgirs-sunset.jpg')} alt="بادگیرهای یزد در غروب" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">

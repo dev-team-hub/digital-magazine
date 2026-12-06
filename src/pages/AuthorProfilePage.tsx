@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/assets'
 
 export function AuthorProfilePage() {
   return (
@@ -17,7 +18,7 @@ export function AuthorProfilePage() {
 
         <div className="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] p-gutter-xl md:p-10 flex flex-col md:flex-row items-start md:items-center gap-gutter-xl">
           {/* Large Circular Avatar */}
-          <img src="/images/authors/mahsa-rezaei.jpg" alt="مهسا رضایی" className="w-28 h-28 md:w-32 md:h-32 rounded-full object-cover border border-light-outline-variant shrink-0" />
+          <img src={asset('images/authors/mahsa-rezaei.jpg')} alt="مهسا رضایی" className="w-28 h-28 md:w-32 md:h-32 rounded-full object-cover border border-light-outline-variant shrink-0" />
 
           {/* Name, Role, 3-line Bio, Socials & Stats */}
           <div className="flex flex-col gap-gutter-md flex-1">
@@ -84,7 +85,7 @@ export function AuthorProfilePage() {
           {/* Article 1 */}
           <Link to="/articles/tehran-urban-space" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/hero-architecture-travertine.jpg" alt="نمای معماری مدرن با سنگ تراورتن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/hero-architecture-travertine.jpg')} alt="نمای معماری مدرن با سنگ تراورتن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -106,7 +107,7 @@ export function AuthorProfilePage() {
           {/* Article 2 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/library-reading-hall.jpg" alt="سالن مطالعه کتابخانه" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/library-reading-hall.jpg')} alt="سالن مطالعه کتابخانه" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -128,7 +129,7 @@ export function AuthorProfilePage() {
           {/* Article 3 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/coffee-notebook.jpg" alt="فنجان قهوه و دفترچه یادداشت" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/coffee-notebook.jpg')} alt="فنجان قهوه و دفترچه یادداشت" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -150,7 +151,7 @@ export function AuthorProfilePage() {
           {/* Article 4 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/manuscripts-pottery.jpg" alt="نسخه‌های خطی و سفال" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/manuscripts-pottery.jpg')} alt="نسخه‌های خطی و سفال" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -172,7 +173,7 @@ export function AuthorProfilePage() {
           {/* Article 5 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/contemporary-courtyard.jpg" alt="حیاط مرکزی معاصر" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/contemporary-courtyard.jpg')} alt="حیاط مرکزی معاصر" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -194,7 +195,7 @@ export function AuthorProfilePage() {
           {/* Article 6 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/concrete-clay-stairs.jpg" alt="معماری مینیمال با نور طبیعی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/concrete-clay-stairs.jpg')} alt="معماری مینیمال با نور طبیعی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">

@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/assets'
 
 export function SearchResultsPage() {
   return (
@@ -56,7 +57,7 @@ export function SearchResultsPage() {
           {/* Result 1 */}
           <Link to="/articles/tehran-urban-space" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex flex-col sm:flex-row gap-gutter-lg items-stretch">
             <div className="w-full sm:w-56 aspect-[16/10] sm:aspect-[4/3] rounded-sm overflow-hidden bg-light-surface-container shrink-0">
-              <img src="/images/editorial/chip-optical-prism.jpg" alt="تراشه پردازنده نوری" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/chip-optical-prism.jpg')} alt="تراشه پردازنده نوری" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="flex flex-col justify-between gap-gutter-sm flex-1">
               <div className="flex flex-col gap-gutter-xs">
@@ -79,7 +80,7 @@ export function SearchResultsPage() {
           {/* Result 2 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex flex-col sm:flex-row gap-gutter-lg items-stretch">
             <div className="w-full sm:w-56 aspect-[16/10] sm:aspect-[4/3] rounded-sm overflow-hidden bg-light-surface-container shrink-0">
-              <img src="/images/editorial/science-lab.jpg" alt="آزمایشگاه علمی مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/science-lab.jpg')} alt="آزمایشگاه علمی مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="flex flex-col justify-between gap-gutter-sm flex-1">
               <div className="flex flex-col gap-gutter-xs">
@@ -102,7 +103,7 @@ export function SearchResultsPage() {
           {/* Result 3 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex flex-col sm:flex-row gap-gutter-lg items-stretch">
             <div className="w-full sm:w-56 aspect-[16/10] sm:aspect-[4/3] rounded-sm overflow-hidden bg-light-surface-container shrink-0">
-              <img src="/images/covers/cover-issue-12.jpg" alt="جلد شماره ۱۲ مجله نمونه" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/covers/cover-issue-12.jpg')} alt="جلد شماره ۱۲ مجله نمونه" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="flex flex-col justify-between gap-gutter-sm flex-1">
               <div className="flex flex-col gap-gutter-xs">
@@ -125,7 +126,7 @@ export function SearchResultsPage() {
           {/* Result 4 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex flex-col sm:flex-row gap-gutter-lg items-stretch">
             <div className="w-full sm:w-56 aspect-[16/10] sm:aspect-[4/3] rounded-sm overflow-hidden bg-light-surface-container shrink-0">
-              <img src="/images/editorial/solar-panels-field.jpg" alt="صفحات خورشیدی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/solar-panels-field.jpg')} alt="صفحات خورشیدی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="flex flex-col justify-between gap-gutter-sm flex-1">
               <div className="flex flex-col gap-gutter-xs">
@@ -148,7 +149,7 @@ export function SearchResultsPage() {
           {/* Result 5 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex flex-col sm:flex-row gap-gutter-lg items-stretch">
             <div className="w-full sm:w-56 aspect-[16/10] sm:aspect-[4/3] rounded-sm overflow-hidden bg-light-surface-container shrink-0">
-              <img src="/images/editorial/library-reading-hall.jpg" alt="سالن مطالعه کتابخانه" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/library-reading-hall.jpg')} alt="سالن مطالعه کتابخانه" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="flex flex-col justify-between gap-gutter-sm flex-1">
               <div className="flex flex-col gap-gutter-xs">
@@ -171,7 +172,7 @@ export function SearchResultsPage() {
           {/* Result 6 */}
           <Link to="/articles" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex flex-col sm:flex-row gap-gutter-lg items-stretch">
             <div className="w-full sm:w-56 aspect-[16/10] sm:aspect-[4/3] rounded-sm overflow-hidden bg-light-surface-container shrink-0">
-              <img src="/images/editorial/modern-tram.jpg" alt="تراموای شهری مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/modern-tram.jpg')} alt="تراموای شهری مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="flex flex-col justify-between gap-gutter-sm flex-1">
               <div className="flex flex-col gap-gutter-xs">

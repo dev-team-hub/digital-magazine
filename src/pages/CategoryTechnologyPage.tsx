@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { asset } from '../lib/assets'
 
 export function CategoryTechnologyPage() {
   return (
@@ -40,7 +41,7 @@ export function CategoryTechnologyPage() {
         <a href="#featured-tech" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
           {/* Image (Right in RTL) */}
           <div className="lg:col-span-6 aspect-[16/10] lg:aspect-auto w-full overflow-hidden bg-light-surface-container">
-            <img src="/images/editorial/chip-optical-prism.jpg" alt="تراشه پردازنده نوری و منشور شیشه‌ای روی میز" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+            <img src={asset('images/editorial/chip-optical-prism.jpg')} alt="تراشه پردازنده نوری و منشور شیشه‌ای روی میز" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
           </div>
 
           {/* Text (Left in RTL) */}
@@ -60,7 +61,7 @@ export function CategoryTechnologyPage() {
 
             <div className="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
               <div className="flex items-center gap-gutter-sm">
-                <img src="/images/authors/amirhossein-naderi.jpg" alt="امیرحسین نادری" className="w-9 h-9 rounded-full object-cover border border-light-outline-variant" />
+                <img src={asset('images/authors/amirhossein-naderi.jpg')} alt="امیرحسین نادری" className="w-9 h-9 rounded-full object-cover border border-light-outline-variant" />
                 <span className="font-label text-label-lg text-light-on-surface">امیرحسین نادری</span>
               </div>
               <div className="flex items-center gap-gutter-sm text-light-on-surface-variant font-label text-label-md tabular-nums">
@@ -80,7 +81,7 @@ export function CategoryTechnologyPage() {
           {/* Tech Card 1 */}
           <a href="#tech-1" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/modern-tram.jpg" alt="تراموای شهری مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/modern-tram.jpg')} alt="تراموای شهری مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -102,7 +103,7 @@ export function CategoryTechnologyPage() {
           {/* Tech Card 2 */}
           <a href="#tech-2" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/solar-panels-field.jpg" alt="صفحات خورشیدی در دشت آفتابی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/solar-panels-field.jpg')} alt="صفحات خورشیدی در دشت آفتابی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -124,7 +125,7 @@ export function CategoryTechnologyPage() {
           {/* Tech Card 3 */}
           <a href="#tech-3" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/observatory-dome.jpg" alt="گنبد رصدخانه و تجهیزات نجومی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/observatory-dome.jpg')} alt="گنبد رصدخانه و تجهیزات نجومی" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -146,7 +147,7 @@ export function CategoryTechnologyPage() {
           {/* Tech Card 4 */}
           <a href="#tech-4" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/library-reading-hall.jpg" alt="فضای مطالعه و کتاب‌های دیجیتال" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/library-reading-hall.jpg')} alt="فضای مطالعه و کتاب‌های دیجیتال" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -168,7 +169,7 @@ export function CategoryTechnologyPage() {
           {/* Tech Card 5 */}
           <a href="#tech-5" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/science-lab.jpg" alt="تجهیزات آزمایشگاهی مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/science-lab.jpg')} alt="تجهیزات آزمایشگاهی مدرن" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">
@@ -190,7 +191,7 @@ export function CategoryTechnologyPage() {
           {/* Tech Card 6 */}
           <a href="#tech-6" className="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
             <div className="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
-              <img src="/images/editorial/coffee-notebook.jpg" alt="میز کار مینیمال با دفترچه یادداشت" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
+              <img src={asset('images/editorial/coffee-notebook.jpg')} alt="میز کار مینیمال با دفترچه یادداشت" className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter" />
             </div>
             <div className="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
               <div className="flex flex-col gap-gutter-sm">

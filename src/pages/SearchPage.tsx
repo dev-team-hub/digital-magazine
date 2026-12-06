@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Icon } from '../components/Icon'
+import { asset } from '../lib/assets'
 
 const RECENT = ['هوش مصنوعی', 'معماری معاصر', 'شماره ۱۲', 'انرژی خورشیدی'] as const
 
@@ -14,28 +15,28 @@ const SUGGESTIONS = [
       </>
     ),
     meta: 'فناوری • امیرحسین نادری',
-    img: '/images/editorial/chip-optical-prism.jpg',
+    img: asset('images/editorial/chip-optical-prism.jpg'),
     alt: 'تراشه پردازنده نوری',
   },
   {
     to: '/articles',
     title: 'دیجیتالی‌سازی نسخه‌های خطی و میراث مکتوب',
     meta: 'فرهنگ • مهسا رضایی',
-    img: '/images/editorial/manuscripts-pottery.jpg',
+    img: asset('images/editorial/manuscripts-pottery.jpg'),
     alt: 'نسخه‌های خطی',
   },
   {
     to: '/categories/technology',
     title: 'آینده انرژی‌های تجدیدپذیر در شهرهای ایران',
     meta: 'علم • دسته‌بندی فناوری',
-    img: '/images/editorial/observatory-dome.jpg',
+    img: asset('images/editorial/observatory-dome.jpg'),
     alt: 'رصدخانه',
   },
   {
     to: '/issues/12',
     title: 'شماره ۱۲: انسان معاصر، هوش مصنوعی و معماری پایدار',
     meta: 'شماره‌های مجله',
-    img: '/images/covers/cover-issue-12.jpg',
+    img: asset('images/covers/cover-issue-12.jpg'),
     alt: 'جلد شماره ۱۲',
   },
 ] as const
