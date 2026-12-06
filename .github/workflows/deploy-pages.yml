@@ -1,3 +1,6 @@
+# Requires: repo Settings → Pages → Source = "GitHub Actions"
+# If Source is "Deploy from a branch", the Jekyll pages-build-deployment
+# job will overwrite this Vite dist deploy with the raw source tree.
 name: Deploy to GitHub Pages
 
 on:

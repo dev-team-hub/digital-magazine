@@ -41,10 +41,14 @@ Mobile mockups `_15`–`_18` are merged into responsive layout + mobile nav draw
 
 The site is built for project Pages at `/digital-magazine/` (`vite.config.ts` `base`).
 
-1. Push to `main` — `.github/workflows/deploy-pages.yml` builds and deploys `dist`.
-2. In the repo **Settings → Pages**, set **Source** to **GitHub Actions** (not “Deploy from a branch”).
+**Critical:** Pages must use **GitHub Actions**, not “Deploy from a branch”.
 
-Serving the repo root without a build leaves a blank page (`index.html` points at `/src/main.tsx`).
+If Source is “Deploy from a branch”, GitHub’s Jekyll job publishes the raw repo (`index.html` → `/src/main.tsx`) and **overwrites** the Vite build from Actions — that is the white screen.
+
+1. Open [Settings → Pages](https://github.com/dev-team-hub/digital-magazine/settings/pages)
+2. Under **Build and deployment → Source**, choose **GitHub Actions**
+3. Open [Actions → Deploy to GitHub Pages](https://github.com/dev-team-hub/digital-magazine/actions/workflows/deploy-pages.yml) → **Run workflow**
+4. Hard-refresh https://dev-team-hub.github.io/digital-magazine/
 
 ## Netlify
 
