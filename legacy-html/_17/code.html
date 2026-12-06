@@ -1,0 +1,410 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بازخوانی فضای شهری تهران — مجله نمونه (موبایل)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C2410C',
+        'light-primary': '#C2410C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFEDE8',
+        'light-on-primary-container': '#832600',
+        'light-secondary': '#59413A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F3F1',
+        'light-on-secondary-container': '#2F312F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#111111',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#5E5F5D',
+        'light-outline': '#777775',
+        'light-outline-variant': '#E3E2E0',
+        'light-inverse-surface': '#1A1C1A',
+        'light-inverse-on-surface': '#FAF9F6',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#832600',
+        'dark-on-primary-container': '#FFDBD0',
+        'dark-secondary': '#E1BFB5',
+        'dark-on-secondary': '#412B24',
+        'dark-secondary-container': '#292A29',
+        'dark-on-secondary-container': '#E3E2E0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2E0',
+        'dark-on-surface-variant': '#ABABA9',
+        'dark-outline': '#91918E',
+        'dark-outline-variant': '#2F312F',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#1A1C1A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'article-body': ['18px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'article-body-mobile': ['17px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased overflow-x-hidden selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <!-- Fixed Thin Reading Progress Bar -->
+  <div aria-hidden="true" class="fixed top-0 left-0 right-0 h-1 bg-light-surface-container z-50">
+    <div id="reading-progress" class="h-full bg-light-primary transition-[width] duration-state-change" style="width: 28%;"></div>
+  </div>
+
+  <div class="min-h-[884px] pb-20 flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. Mobile Header -->
+    <header class="border-b border-light-outline-variant bg-light-surface sticky top-1 z-30">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 min-h-[44px]">
+          <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+          <span class="font-headline text-headline-sm text-light-on-surface tracking-tight" data-design-text-token="headline-sm">مجله نمونه</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="جستجو در مقالات" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+          </button>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="باز کردن منوی ناوبری" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+      <article>
+
+        <!-- 2. Article Header -->
+        <header class="px-gutter-md pt-gutter-lg pb-gutter-lg flex flex-col items-start gap-gutter-md">
+          <span class="inline-flex px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">فرهنگ و معماری</span>
+
+          <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            بازخوانی فضای شهری تهران؛ از معماری آجری تا موزه‌های معاصر
+          </h1>
+
+          <p class="font-body text-article-body-mobile text-light-on-surface-variant text-pretty" data-design-text-token="article-body-mobile">
+            چگونه معماران نسل جدید با الهام از هندسه بومی و مصالح طبیعی، فضاهای فرهنگی آرام و ماندگاری در دل کلان‌شهرهای پرشتاب امروز خلق می‌کنند.
+          </p>
+
+          <!-- Meta Row -->
+          <div class="w-full flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant text-light-on-surface-variant font-label text-label-md tabular-nums">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKisQWf8QQilaizDi83-2Fk_0t_t52pRLxs8G43v79rTRCYpYgXh1cZ0Vw5Pz4t9WSSfTQhKwqeeiYxH7Tdf7fmnVVmzTVtcQ2FWivrmpEdF6IveOnQnAG4FT71mJokeE-4sEYKbjdOw1eoiJL81NUHGnjfQg3-WDpAGFbmOvh4V0yU7xFAhAuv3Gi-6ezLmqt1sdldeVNFTQRy1Ik3ruX0wQTsabLGlIyhlm_TBHCK68" alt="مهسا رضایی" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">مهسا رضایی</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-md">۱۵ آذر ۱۴۰۵</span>
+              <span aria-hidden="true">•</span>
+              <span class="inline-flex items-center gap-1" data-design-text-token="label-md">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">schedule</span>
+                ۸ دقیقه مطالعه
+              </span>
+            </div>
+          </div>
+        </header>
+
+        <!-- 3. Cover Image -->
+        <figure class="px-gutter-md pb-gutter-lg">
+          <div class="aspect-[16/10] w-full rounded-md overflow-hidden bg-light-surface-container border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZToYfqaRPRy0SyrAUJjw3caoIPuDUKuJaw80kvvPeTLRKkjEHSjAo0A7BepdJLk9Cnd8fgMVIhonJnRseQz0J4RvTFp5RSgiS6tByp9c7aR3JNPYnS9a-4XPpwRf18kf5EDWcaWPQq_IVwQ0n0NHZCwlhj9W2FZN-0x3sWMkcTMoSYli8umSYDsIK_89unBql9fzAjvxbDotuzEcgYjoAfaIm9g9oTb2UW-fRuvXpt4e_AfGUSw" alt="نمای معماری مدرن با طاق‌های سنگ تراورتن" class="w-full h-full object-cover">
+          </div>
+          <figcaption class="mt-gutter-sm font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+            طاق‌های سنگی و بازی نور طبیعی در یکی از مراکز فرهنگی نوساز در مرکز تهران
+          </figcaption>
+        </figure>
+
+        <!-- 4. Collapsible Table of Contents Box above the body -->
+        <section aria-label="فهرست مطالب" class="px-gutter-md pb-gutter-lg">
+          <div class="bg-light-surface-container-low rounded-md border border-light-outline-variant overflow-hidden">
+            <button id="toc-toggle" type="button" aria-expanded="true" aria-controls="toc-panel" class="w-full min-h-[48px] px-gutter-md py-3 flex items-center justify-between text-right">
+              <span class="flex items-center gap-gutter-sm font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">toc</span>
+                <span>فهرست مطالب</span>
+              </span>
+              <span id="toc-chevron" class="material-symbols-outlined text-[20px] text-light-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_less</span>
+            </button>
+            <nav id="toc-panel" class="px-gutter-md pb-gutter-md pt-gutter-xs border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+              <a href="#sec-brick-heritage" class="min-h-[44px] flex items-center font-label text-label-lg text-light-primary border-r-2 border-light-primary pr-3" data-design-text-token="label-lg">
+                بازگشت به آجر و سنگ؛ از تزیین تا ساختار
+              </a>
+              <a href="#sec-courtyard-revival" class="min-h-[44px] flex items-center font-body text-body-md text-light-on-surface-variant border-r-2 border-transparent pr-3" data-design-text-token="body-md">
+                احیای حیاط مرکزی در موزه‌ها و گالری‌های شهری
+              </a>
+              <a href="#sec-design-principles" class="min-h-[44px] flex items-center font-body text-body-md text-light-on-surface-variant border-r-2 border-transparent pr-5" data-design-text-token="body-md">
+                چهار اصل کلیدی در طراحی فضاهای فرهنگی
+              </a>
+              <a href="#sec-future-city" class="min-h-[44px] flex items-center font-body text-body-md text-light-on-surface-variant border-r-2 border-transparent pr-3" data-design-text-token="body-md">
+                آینده فضای عمومی و شبکه فرهنگی
+              </a>
+            </nav>
+          </div>
+        </section>
+
+        <!-- 5. Article Body (17px / line-height ~2 via text-article-body-mobile) -->
+        <div class="px-gutter-md pb-gutter-xl flex flex-col gap-gutter-lg">
+          <p class="font-body text-article-body-mobile text-light-on-surface text-pretty" data-design-text-token="article-body-mobile">
+            در دهه‌های اخیر، سیمای شهر تهران بیش از هر زمان دیگری دستخوش دگرگونی‌های شتابان شده است. میان انبوه برج‌های شیشه‌ای و بزرگراه‌های پرترافیک، جریان تازه‌ای در معماری معاصر ایران شکل گرفته که می‌کوشد با بازگشت به مصالح بومی، نسبت میان انسان، نور طبیعی و سکوت شهری را بازتعریف کند.
+          </p>
+
+          <h2 id="sec-brick-heritage" class="font-headline text-headline-sm text-light-on-surface pt-gutter-sm text-balance" data-design-text-token="headline-sm">
+            بازگشت به آجر و سنگ؛ از تزیین تا ساختار
+          </h2>
+
+          <p class="font-body text-article-body-mobile text-light-on-surface text-pretty" data-design-text-token="article-body-mobile">
+            آجر و سنگ تراورتن برای سده‌ها مصالح اصلی معماری فلات ایران بوده‌اند، اما در معماری معاصر کاربرد آن‌ها از یک لایه تزیینی صرف فراتر رفته است. معماران امروز از چیدمان‌های هندسی آجر برای کنترل تابش تند آفتاب و ایجاد تهویه طبیعی استفاده می‌کنند.
+          </p>
+
+          <!-- Pull-quote -->
+          <blockquote class="my-gutter-xs pr-gutter-md border-r-4 border-light-primary bg-light-surface-container-low rounded-l-md py-gutter-md pl-gutter-md">
+            <p class="font-headline text-title-md text-light-on-surface text-pretty" data-design-text-token="title-md">
+              «معماری ماندگار زمانی شکل می‌گیرد که مصالح بومی نه برای تقلید از گذشته، بلکه برای پاسخ به نیازهای زیستی انسان امروز به کار گرفته شوند.»
+            </p>
+            <footer class="mt-gutter-sm font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+              — دکتر بهرام فرهادی، پژوهشگر تاریخ معماری معاصر
+            </footer>
+          </blockquote>
+
+          <h2 id="sec-courtyard-revival" class="font-headline text-headline-sm text-light-on-surface pt-gutter-sm text-balance" data-design-text-token="headline-sm">
+            احیای حیاط مرکزی در موزه‌ها و گالری‌های شهری
+          </h2>
+
+          <p class="font-body text-article-body-mobile text-light-on-surface text-pretty" data-design-text-token="article-body-mobile">
+            یکی از شاخص‌ترین الگوهای طراحی در مراکز فرهنگی تازه تأسیس تهران، بازخوانی حیاط مرکزی به مثابه یک آستانه میان هیاهوی خیابان و آرامش فضای نمایشگاهی است.
+          </p>
+
+          <!-- Inline Image -->
+          <figure class="my-gutter-xs">
+            <div class="aspect-[16/10] w-full rounded-md overflow-hidden bg-light-surface-container border border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6LSfLSBZ8EbMQ7EI2AZdjhTcHuVP8H_emxbATiHxGsfxYvFULpXi_TOgK2AgtcU0StgV9ckt8XXSqx1f9OPJBQ4G71hUjEnH5VnwQFmUkLS6IUtt5ZVyNCShnQxIN1tF9-WcIOjAviM-SUrM0g4Rfc3ByFDigoEmqRiUQvhGadsQ9-z02WXvimfb2VAvmvuy0PDPJ-K62dDZjNo-iTeHbdNawuFKbSUmQmf-jFHBzBFyTSW6desFyTUxS-8Aa1DCA_Q" alt="حیاط مرکزی معاصر با دیوارهای آجری و حوض آب" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="mt-gutter-sm font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+              ترکیب آجر، سنگ و آب در حیاط مرکزی یکی از گالری‌های مستقل محله کریم‌خان
+            </figcaption>
+          </figure>
+
+          <h3 id="sec-design-principles" class="font-headline text-title-md text-light-on-surface pt-gutter-xs text-balance" data-design-text-token="title-md">
+            چهار اصل کلیدی در طراحی فضاهای فرهنگی جدید
+          </h3>
+
+          <ul class="list-disc pr-5 flex flex-col gap-gutter-sm font-body text-article-body-mobile text-light-on-surface">
+            <li data-design-text-token="article-body-mobile">بهره‌گیری حداکثری از نور طبیعی غیرمستقیم برای حفظ آثار هنری</li>
+            <li data-design-text-token="article-body-mobile">گشودن همکف بنا به روی پیاده‌رو و ایجاد فضاهای عمومی رایگان</li>
+            <li data-design-text-token="article-body-mobile">استفاده از مصالح مقاوم در برابر اقلیم خشک و آلودگی هوا</li>
+            <li data-design-text-token="article-body-mobile">طراحی انعطاف‌پذیر سالن‌ها برای میزبانی هم‌زمان نشست‌ها و نمایشگاه‌ها</li>
+          </ul>
+
+          <h2 id="sec-future-city" class="font-headline text-headline-sm text-light-on-surface pt-gutter-sm text-balance" data-design-text-token="headline-sm">
+            آینده فضای عمومی؛ از بناهای تک‌افتاده تا شبکه فرهنگی
+          </h2>
+
+          <p class="font-body text-article-body-mobile text-light-on-surface text-pretty" data-design-text-token="article-body-mobile">
+            پیوند میان موزه‌های کوچک، کتابخانه‌های محلی و مسیرهای پیاده‌روی امن می‌تواند کیفیت زیست شهری را در کلان‌شهری مانند تهران به‌طور ملموسی ارتقا دهد.
+          </p>
+
+          <!-- Tags Row -->
+          <div class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center gap-gutter-sm">
+            <a href="#tag-arch" class="inline-flex items-center min-h-[44px] px-3.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">معماری معاصر</a>
+            <a href="#tag-tehran" class="inline-flex items-center min-h-[44px] px-3.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">تهران</a>
+            <a href="#tag-urban" class="inline-flex items-center min-h-[44px] px-3.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">فضای شهری</a>
+          </div>
+
+          <!-- Author Box -->
+          <section aria-label="درباره نویسنده" class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKisQWf8QQilaizDi83-2Fk_0t_t52pRLxs8G43v79rTRCYpYgXh1cZ0Vw5Pz4t9WSSfTQhKwqeeiYxH7Tdf7fmnVVmzTVtcQ2FWivrmpEdF6IveOnQnAG4FT71mJokeE-4sEYKbjdOw1eoiJL81NUHGnjfQg3-WDpAGFbmOvh4V0yU7xFAhAuv3Gi-6ezLmqt1sdldeVNFTQRy1Ik3ruX0wQTsabLGlIyhlm_TBHCK68" alt="مهسا رضایی" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">مهسا رضایی</h3>
+                <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">سردبیر فرهنگ و هنر</p>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              روزنامه‌نگار و پژوهشگر حوزه فرهنگ، معماری معاصر و مطالعات شهری. طی ده سال گذشته یادداشت‌ها و گزارش‌های تحلیلی متعددی درباره فضای عمومی منتشر کرده است.
+            </p>
+            <a href="#author-articles" class="min-h-[44px] inline-flex items-center gap-1 font-label text-label-lg text-light-primary" data-design-text-token="label-lg">
+              <span>مشاهده مقالات نویسنده</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            </a>
+          </section>
+        </div>
+
+      </article>
+
+      <!-- Divider -->
+      <div class="px-gutter-md"><hr class="border-light-outline-variant"></div>
+
+      <!-- 6. Related Articles (Single Column Stack) -->
+      <section aria-labelledby="related-heading" class="px-gutter-md py-gutter-xl flex flex-col gap-gutter-md">
+        <h2 id="related-heading" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+          مقالات مرتبط
+        </h2>
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <a href="#related-1" class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex gap-gutter-md items-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTa8LA2-8JGkPQoSK2GkfrjgyV4nd3PibWrplL_jB5Bzzd9WNryrB__40A7gqsoHikDV0UCne6v0IFTtuGFU6SzuDo1EvRrtIY57hQfiUJlWMeE1Slrx6R1S_8GV4sqkxxR8fLaAj3xfzgcjOp7zbo3N6kTFZZtbr0CVIHFPWsN5oe92keHpozqHVAf_UX7sPyn-Vwe90glDztlS5MUHDYjrHHFylH7RSXq7td9Ue_Ds-6" alt="پله‌های بتنی و دیوار سفالی" class="w-24 h-24 rounded-sm object-cover shrink-0">
+            <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+              <span class="inline-flex self-start px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">هنر</span>
+              <h3 class="font-headline text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">
+                مینیمالیسم در معماری معاصر؛ گفت‌وگو با طراحان جوان
+              </h3>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۸ آذر ۱۴۰۵</span>
+            </div>
+          </a>
+
+          <a href="#related-2" class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex gap-gutter-md items-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfPdl1gwHp7R6r7E0iWYneCHV95rw_lcqn7m8XxBuomPvKt13myQKL9qCXlzRlsfYvg0n-PYDY2WkC7gEW5-fIhFs8uYz08Wz9J77S8HHcquOv9OnVgQKegoFTDacxFuZZT6d2l4zLQ2XxjYGCRe02FwhRIu2sbagUd8fT1uy0b5YOQsK2J0FV6sCOWiLlaZ3vKTDuxFw7-ui2_zXI6VqgM1TF4uyYq1iauK9OTetvzN0" alt="بادگیرهای یزد" class="w-24 h-24 rounded-sm object-cover shrink-0">
+            <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+              <span class="inline-flex self-start px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">سفر</span>
+              <h3 class="font-headline text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">
+                سفرنامه یزد؛ درس‌هایی از معماری کویر برای گرمایش جهانی
+              </h3>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۶ آذر ۱۴۰۵</span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (extra bottom padding for sticky share bar) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md pt-gutter-lg pb-24 text-center">
+      <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+        © ۱۴۰۵ مجله نمونه — تمامی حقوق محفوظ است.
+      </p>
+    </footer>
+
+    <!-- Bottom Sticky Share Bar (44px touch targets) -->
+    <aside aria-label="اشتراک‌گذاری مقاله" class="fixed bottom-0 left-0 right-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-2 flex items-center justify-between gap-gutter-sm">
+      <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">اشتراک مقاله:</span>
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="کپی پیوند مقاله" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface hover:text-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">link</span>
+        </button>
+        <button type="button" aria-label="اشتراک‌گذاری در تلگرام" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface hover:text-light-primary">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 5L2 12.5l7 1.5M21 5l-2.5 15L9 14M21 5L9 14m0 0v5l3.5-3.5"></path>
+          </svg>
+        </button>
+        <button type="button" aria-label="اشتراک‌گذاری در واتساپ" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface hover:text-light-primary">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"></path>
+            <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"></path>
+          </svg>
+        </button>
+        <button type="button" aria-label="اشتراک‌گذاری در ایکس" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface hover:text-light-primary">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4l16 16M20 4L4 20"></path>
+          </svg>
+        </button>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('toc-toggle');
+      var panel = document.getElementById('toc-panel');
+      var chevron = document.getElementById('toc-chevron');
+      if (toggle && panel && chevron) {
+        toggle.addEventListener('click', function () {
+          var expanded = toggle.getAttribute('aria-expanded') === 'true';
+          toggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          panel.classList.toggle('hidden', expanded);
+          chevron.textContent = expanded ? 'expand_more' : 'expand_less';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,739 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مجله نمونه — نشریه آنلاین فرهنگ، فناوری و علم</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C2410C',
+        'light-primary': '#C2410C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFEDE8',
+        'light-on-primary-container': '#832600',
+        'light-secondary': '#59413A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F3F1',
+        'light-on-secondary-container': '#2F312F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#111111',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#5E5F5D',
+        'light-outline': '#777775',
+        'light-outline-variant': '#E3E2E0',
+        'light-inverse-surface': '#1A1C1A',
+        'light-inverse-on-surface': '#FAF9F6',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#832600',
+        'dark-on-primary-container': '#FFDBD0',
+        'dark-secondary': '#E1BFB5',
+        'dark-on-secondary': '#412B24',
+        'dark-secondary-container': '#292A29',
+        'dark-on-secondary-container': '#E3E2E0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2E0',
+        'dark-on-surface-variant': '#ABABA9',
+        'dark-outline': '#91918E',
+        'dark-outline-variant': '#2F312F',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#1A1C1A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'article-body': ['18px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'article-body-mobile': ['17px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Header -->
+    <header class="border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-[1200px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Logo (Right in RTL) -->
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 group">
+          <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+          <span class="font-headline text-headline-md text-light-on-surface tracking-tight" data-design-text-token="headline-md">مجله نمونه</span>
+        </a>
+
+        <!-- Main Navigation -->
+        <nav aria-label="منوی اصلی" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">خانه</a>
+          <a href="#articles" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">مقالات</a>
+          <a href="#categories" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">دسته‌بندی‌ها</a>
+          <a href="#authors" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">نویسندگان</a>
+          <a href="#issues" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change py-1" data-design-text-token="label-lg">شماره‌های مجله</a>
+        </nav>
+
+        <!-- Search Icon Button (Left in RTL) -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="جستجو در مقالات" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+
+      <!-- 2. Featured Area -->
+      <section aria-label="مقالات برگزیده" class="max-w-[1200px] mx-auto px-page-margin pt-gutter-xl pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+          <!-- Large Featured Article Card (Right 2/3 in RTL) -->
+          <div class="lg:col-span-8">
+            <!-- COMPONENT: card-featured-hero -->
+            <a href="#featured-article" data-component-id="card-featured-hero" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change ease-state-change overflow-hidden flex flex-col h-full">
+              <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZToYfqaRPRy0SyrAUJjw3caoIPuDUKuJaw80kvvPeTLRKkjEHSjAo0A7BepdJLk9Cnd8fgMVIhonJnRseQz0J4RvTFp5RSgiS6tByp9c7aR3JNPYnS9a-4XPpwRf18kf5EDWcaWPQq_IVwQ0n0NHZCwlhj9W2FZN-0x3sWMkcTMoSYli8umSYDsIK_89unBql9fzAjvxbDotuzEcgYjoAfaIm9g9oTb2UW-fRuvXpt4e_AfGUSw" alt="نمای معماری مدرن با سنگ تراورتن و نور طبیعی خورشید" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+              </div>
+              <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg flex-1">
+                <div class="flex flex-col gap-gutter-md">
+                  <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">فرهنگ و معماری</span>
+                  <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="display-lg">
+                    بازخوانی فضای شهری تهران؛ از معماری آجری تا موزه‌های معاصر
+                  </h1>
+                  <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                    چگونه معماران نسل جدید با الهام از هندسه بومی و مصالح طبیعی، فضاهای فرهنگی آرام و ماندگاری در دل کلان‌شهرهای پرشتاب امروز خلق می‌کنند.
+                  </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                  <div class="flex items-center gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKisQWf8QQilaizDi83-2Fk_0t_t52pRLxs8G43v79rTRCYpYgXh1cZ0Vw5Pz4t9WSSfTQhKwqeeiYxH7Tdf7fmnVVmzTVtcQ2FWivrmpEdF6IveOnQnAG4FT71mJokeE-4sEYKbjdOw1eoiJL81NUHGnjfQg3-WDpAGFbmOvh4V0yU7xFAhAuv3Gi-6ezLmqt1sdldeVNFTQRy1Ik3ruX0wQTsabLGlIyhlm_TBHCK68" alt="مهسا رضایی" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant">
+                    <div class="flex flex-col">
+                      <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">مهسا رضایی</span>
+                      <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">سردبیر فرهنگ و هنر</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-gutter-md text-light-on-surface-variant font-label text-label-md tabular-nums">
+                    <span data-design-text-token="label-md">۱۵ آذر ۱۴۰۵</span>
+                    <span aria-hidden="true">•</span>
+                    <span class="inline-flex items-center gap-1.5" data-design-text-token="label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">schedule</span>
+                      ۸ دقیقه مطالعه
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- Column of 3 Smaller Featured Items (Left 1/3 in RTL) -->
+          <div class="lg:col-span-4 flex flex-col justify-between gap-gutter-md">
+            <!-- Small Featured 1 -->
+            <a href="#featured-1" data-component-id="card-featured-compact" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex gap-gutter-md items-start flex-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4JlEsfy7FurtT8XmrV1R7T12I39xL4JMu2QXtu9d4v0W0a4s-B2Ut0VS7WyBHhktQ8BpgYqrQb25S6lnT7VVMEtVZjuBO8lfynvJdjjg-NZ0zZmUcbkRBSlVnebI4An633pvWs5IkJooTgdP5mhMeW2Em027mHxcnvKzmNXRznKwFg9ROs-fhsCSFO4-wzMJWedTZPPk2-nrHTLJrkW5vEUcGPOGtlSDKrYweQgZqj3uK6MhjS94" alt="تراشه پردازنده مدرن و منشور شیشه‌ای" class="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container">
+              <div class="flex flex-col justify-between gap-gutter-xs flex-1 h-full">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="inline-flex self-start px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">فناوری</span>
+                  <h2 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                    انقلاب پردازنده‌های نوری در محاسبات هوش مصنوعی
+                  </h2>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-light-on-surface-variant font-label text-label-md tabular-nums pt-1">
+                  <span data-design-text-token="label-md">۱۴ آذر ۱۴۰۵</span>
+                  <span aria-hidden="true">•</span>
+                  <span data-design-text-token="label-md">۵ دقیقه</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Small Featured 2 -->
+            <a href="#featured-2" data-component-id="card-featured-compact" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex gap-gutter-md items-start flex-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCl1cbzJqS7mUgbMSd4szEdY6Xh2d7f2UKS698bY8o2jDdX0VujtiEuCbNUQJXdRvKzL0k62u-QZfBYkWXdo2V2Xu1BslHYbvsdidOSUNchG5M8Os-ADy3pwo1ewQJBcD3hl3Tfn2c3OezKzOZ0Tl3TdcyagQZBWzTQVaT5NxPR5E4Tp7G32gpxLwVrxcXUtXTmDPMOcaZHZTs8mu15IVmIhHWyx_avcUO9Q73_ZmbDlExHV_TzxfQk" alt="سفال‌های سنتی ایرانی و نسخه‌های خطی" class="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container">
+              <div class="flex flex-col justify-between gap-gutter-xs flex-1 h-full">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="inline-flex self-start px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">فرهنگ</span>
+                  <h2 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                    دیجیتالی‌سازی نسخه‌های خطی و میراث مکتوب
+                  </h2>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-light-on-surface-variant font-label text-label-md tabular-nums pt-1">
+                  <span data-design-text-token="label-md">۱۳ آذر ۱۴۰۵</span>
+                  <span aria-hidden="true">•</span>
+                  <span data-design-text-token="label-md">۶ دقیقه</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Small Featured 3 -->
+            <a href="#featured-3" data-component-id="card-featured-compact" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change p-gutter-md flex gap-gutter-md items-start flex-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxjLEH40T4liUvfXu3xNB9vaJkdkE51JVQ79NQUZ26LFHcPir1pn5BJegRbnvjJ2M_MVNF5wML3SBheXBPVxmzd1JEfqdgW5r2h3d1qQfxeWDUjieN2tbr2_ZZTNrchboup77mDwhkUzaycWnV3rZSz24ppMBVokE_OGhYkQJQNoE0nBIudK9qsgzwLrEXyt-ZxtpQk8QjibbzkMsGe7ktvROF5rEefIqs29Yf1dKP9akwZ7WSXPy_" alt="گنبد رصدخانه در آسمان گرگ‌ومیش" class="w-24 h-24 rounded-sm object-cover shrink-0 bg-light-surface-container">
+              <div class="flex flex-col justify-between gap-gutter-xs flex-1 h-full">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="inline-flex self-start px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">علم</span>
+                  <h2 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                    پژوهش‌های تازه رصدخانه ملی در شناخت سیارات فراخورشیدی
+                  </h2>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-light-on-surface-variant font-label text-label-md tabular-nums pt-1">
+                  <span data-design-text-token="label-md">۱۱ آذر ۱۴۰۵</span>
+                  <span aria-hidden="true">•</span>
+                  <span data-design-text-token="label-md">۷ دقیقه</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="max-w-[1200px] mx-auto px-page-margin">
+        <hr class="border-light-outline-variant">
+      </div>
+
+      <!-- 3. Latest Issue Section -->
+      <section id="issues" aria-labelledby="latest-issue-heading" class="max-w-[1200px] mx-auto px-page-margin py-section">
+        <div class="bg-light-surface-container-low rounded-md border border-light-outline-variant p-gutter-xl md:p-12 grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Magazine Cover with slight 3D shadow -->
+          <div class="md:col-span-4 flex justify-center">
+            <div class="relative w-60 aspect-[3/4] rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-[14px_18px_36px_rgba(17,17,17,0.16),-3px_0_8px_rgba(17,17,17,0.06)]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAg4quXWmtDeynsTG_KXKUHuLptq8texvlX188j3wuhM0cLc1xxRXJSB4M2k3NqnCG9QIEJGjy6Cbo5eo7vhHT7a_iD3f9r3Wcme4CN2aCbZQ3HKz2WQE8885VxGoBg_VPwc9DiEXz0mIg4jTD6XSMrhvN8IB81kPqq-I9cedwDCAgsOp-1nutcseyVleX-Hu5KvsSj8PDQL2p43jI039rGiwrvvxLAOhHCPBUV53wKCN7yyOMbkzipNOuIhA" alt="جلد شماره ۱۲ مجله نمونه" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <!-- Issue Details & CTAs -->
+          <div class="md:col-span-8 flex flex-col items-start gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">شماره ۱۲</span>
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">ویژه‌نامه پاییز ۱۴۰۵</span>
+            </div>
+
+            <h2 id="latest-issue-heading" class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              آخرین شماره مجله
+            </h2>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              در شماره دوازدهم مجله نمونه، پرونده‌ای ویژه درباره نسبت انسان معاصر با هوش مصنوعی، آینده نشر دیجیتال و تحولات معماری پایدار در شهرهای ایران گشوده‌ایم. این شماره شامل ۱۲ مقاله تحلیلی و گفت‌وگوهای اختصاصی است.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-opacity duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+                <span data-design-text-token="label-lg">مطالعه آنلاین</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                <span data-design-text-token="label-lg">دانلود PDF</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="max-w-[1200px] mx-auto px-page-margin">
+        <hr class="border-light-outline-variant">
+      </div>
+
+      <!-- 4. Latest Articles (3-column grid of 9 cards) -->
+      <section id="articles" aria-labelledby="latest-articles-heading" class="max-w-[1200px] mx-auto px-page-margin py-section">
+        <div class="flex items-baseline justify-between gap-gutter-md mb-gutter-xl">
+          <h2 id="latest-articles-heading" class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            تازه‌ترین مقالات
+          </h2>
+          <a href="#all-articles" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:opacity-80 transition-opacity duration-state-change" data-design-text-token="label-lg">
+            <span>مشاهده همه مقالات</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Article 1 -->
+          <a href="#article-1" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrACfwTEgnPbMmDmT7bxNXQKoBLelBBRAT6XahwClDMXMKj9-0Ck_aFG46gNbM-uXDOxes4gVM4T7D_x0h1tX4FauYH2Zaf0MG-F0PT9pM924TQsd66KpfW_LqGfTHO8fEQ4Q0il_kZhcIdVUbxcta1L5_vnl1zisx-5ov3P6QF-3gJ-ffbQScCqpzY6FrAcJtjy71F6gLPeaPy40Rlp_zeqZsTW_lEbwRH9nUwKrWcOjXBz" alt="تراموای شهری مدرن" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">فناوری</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  حمل‌ونقل هوشمند و آینده تردد پاک در کلان‌شهرها
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">امیرحسین نادری</span>
+                <span data-design-text-token="label-md">۱۳ آذر ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Article 2 -->
+          <a href="#article-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSsNxcU5JDngeAEojQAZNIIRDdEi_W901UcM37UMXs6pEk8S2Dz3HE0tcz-WPM0OxFWu1VtbVDqIFjffQIKKnrTf9C6KrvkfyC6pITwO5Y51fF1fW8VEKEgrX4XRx_kE_3--SO_qWHSc9TXv7fVmOsnpxYP9CWA9_pTO5U-DF7yGeuMT8offMOx9bCoRWLEUdvUqTCvm-r8k3yBiKPH9FI_Bua7zOzyV6UqNwPxvRebbFl" alt="سالن مطالعه کتابخانه با نور خورشید" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">فرهنگ</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  بازگشت به خواندن عمیق در عصر پیام‌های کوتاه
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">مهسا رضایی</span>
+                <span data-design-text-token="label-md">۱۲ آذر ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Article 3 -->
+          <a href="#article-3" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaShKX2CEoIeIC7_Fku-y5AioI37u5xCO-pn4a9w5tZu9baBiMBr5yQooRZTMrB5KZGeu3pLuEtRxvi7LlXlkhcLbE1Xz3SHV_eyKy2ihoZO8DXH3YdaCfGG5pu-aewFNqRTW4HI7msAh7WQpaGNTw5_u8sH_jFlaMiOK-VkaRrHxUmu1d_kcsfhfRK5iMQLKse_2ajkycn7xIuaPO19mOOsRmbWbBGJNmP-5qubtpHKjE" alt="آزمایشگاه علمی مدرن" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">علم</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  دستاوردهای تازه زیست‌فناوری در درمان بیماری‌های ژنتیکی
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">دکتر بهرام فرهادی</span>
+                <span data-design-text-token="label-md">۱۰ آذر ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Article 4 -->
+          <a href="#article-4" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTa8LA2-8JGkPQoSK2GkfrjgyV4nd3PibWrplL_jB5Bzzd9WNryrB__40A7gqsoHikDV0UCne6v0IFTtuGFU6SzuDo1EvRrtIY57hQfiUJlWMeE1Slrx6R1S_8GV4sqkxxR8fLaAj3xfzgcjOp7zbo3N6kTFZZtbr0CVIHFPWsN5oe92keHpozqHVAf_UX7sPyn-Vwe90glDztlS5MUHDYjrHHFylH7RSXq7td9Ue_Ds-6" alt="پله‌های بتنی و دیوار سفالی در نور آفتاب" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">هنر</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  مینیمالیسم در معماری معاصر؛ گفت‌وگو با طراحان جوان
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">نگار شریفی</span>
+                <span data-design-text-token="label-md">۸ آذر ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Article 5 -->
+          <a href="#article-5" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfPdl1gwHp7R6r7E0iWYneCHV95rw_lcqn7m8XxBuomPvKt13myQKL9qCXlzRlsfYvg0n-PYDY2WkC7gEW5-fIhFs8uYz08Wz9J77S8HHcquOv9OnVgQKegoFTDacxFuZZT6d2l4zLQ2XxjYGCRe02FwhRIu2sbagUd8fT1uy0b5YOQsK2J0FV6sCOWiLlaZ3vKTDuxFw7-ui2_zXI6VqgM1TF4uyYq1iauK9OTetvzN0" alt="بادگیرهای یزد در ساعت طلایی غروب" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">سفر</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  سفرنامه یزد؛ درس‌هایی از معماری کویر برای گرمایش جهانی
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">نگار شریفی</span>
+                <span data-design-text-token="label-md">۶ آذر ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Article 6 -->
+          <a href="#article-6" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaRC9l546OLmbbkX0Wa5a4Jsu2mqZb8QDbezMSlYZ6xjqvwL0-CGP41tBGtAUhILEddZAaQ9EhNIlIj71uB0C4DhmowtBsDKH6Ov279gCKXOyLWOsk_oFMKrKI_uFO-K9AykBe5baLR6apyf6VlFBm3M7tP9zxJqUrjEb70AN8KqfjfnoWR08Mzi8_OIMHXau4bBTddyf1VFjuk5hflz2wyimG2JumZyiaBO_deiG3qmE" alt="کارگاه مجسمه‌سازی و سفال" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">هنر</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  جایگاه صنایع دستی و سفالگری معاصر در اقتصاد خلاق
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">کیوان مقصودی</span>
+                <span data-design-text-token="label-md">۴ آذر ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Article 7 -->
+          <a href="#article-7" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxbKQmLXVzdfXAZQg5VMZFN6QfY2bHFGLu-dZGdddzHzSUevKmXg2Oo_4jC7TxGWgffIeBGLQYLGHiYvgLpJ2NiQqug8olEEaZMGoajiHJLg2RaEJh40yxkZZvFiAbt9w3SWdl273PZbRTqjibpPL9rnyXhfjrlY3jAxJC1Wwo8VBu6faO94EQ6Iivoy-q7ljAz_0TCqgkZeseUr6PkAOXBw8NeotByYc9JLRRHP-8cJ1y" alt="فنجان قهوه و دفترچه یادداشت" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">سبک زندگی</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  آیین‌های صبحگاهی و هنر تمرکز در محیط کار دورکار
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">مهسا رضایی</span>
+                <span data-design-text-token="label-md">۲ آذر ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Article 8 -->
+          <a href="#article-8" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqDSPXseTjp6i3LtrRkecSmrPllo2zyGRRqMLJirwuYUPaBiQK1Z6heo39mSbIqnNSN-wPjRwVkRMj5pA44lU5VbCfiS2U2OjoFyZr9NKg2JrZgwVF8gCV_-mEacprgeU0rX_Ua5SeRDL4l04qHgQc5FTsPvbvyCjOqqfey0nz1p8LxwMuesnb2SadyicUoz-76Oz_oAL6l6UUJAbr3e2aZwU7ACfCVbo_16ZTOVIPYFaf" alt="صفحات خورشیدی در دشت آفتابی" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">اقتصاد</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  سرمایه‌گذاری در انرژی‌های تجدیدپذیر و آینده صنعت برق
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">کیوان مقصودی</span>
+                <span data-design-text-token="label-md">۳۰ آبان ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Article 9 -->
+          <a href="#article-9" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] hover:border-light-primary transition-colors duration-state-change overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjAYu9zWk-VsOiW0-x2s0_8D4V5FxzosKi7G4oGJznBBbvLJrOZ5uMp4KT2Z21Mr9CbiLT7lB0C5jW1Z9mJ30T_evW4cU89EVmWHxpQGRiakQFSG6NvD2BD3JjXqvLEmDOQ-Fzy9agbgDxEYD-Gq2ctgOSik2WWGokj2kXfQ6F1KplgBUD25bxUeQF1xll36kp_wvkAnRysJaGqUNOUEqQO4KYaKBkxIajlceE478bb-Y" alt="تالار کنسرت با طراحی آکوستیک چوبی" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter">
+            </div>
+            <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">سلامت</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change text-balance" data-design-text-token="title-md">
+                  تأثیر معماری آکوستیک و سکوت شهری بر سلامت روان
+                </h3>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md pt-gutter-sm border-t border-light-outline-variant tabular-nums">
+                <span data-design-text-token="label-md">دکتر بهرام فرهادی</span>
+                <span data-design-text-token="label-md">۲۷ آبان ۱۴۰۵</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="max-w-[1200px] mx-auto px-page-margin">
+        <hr class="border-light-outline-variant">
+      </div>
+
+      <!-- 5. Categories Strip (8 category chips/cards with article counts) -->
+      <section id="categories" aria-labelledby="categories-heading" class="max-w-[1200px] mx-auto px-page-margin py-section">
+        <div class="flex items-baseline justify-between mb-gutter-lg">
+          <h2 id="categories-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+            دسته‌بندی‌های موضوعی
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-gutter-md">
+          <!-- Category 1 -->
+          <a href="#cat-tech" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change text-center">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">memory</span>
+            <span class="font-label text-label-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">فناوری</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۴۸ مقاله</span>
+          </a>
+
+          <!-- Category 2 -->
+          <a href="#cat-culture" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change text-center">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">auto_stories</span>
+            <span class="font-label text-label-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">فرهنگ</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۶۲ مقاله</span>
+          </a>
+
+          <!-- Category 3 -->
+          <a href="#cat-economy" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change text-center">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">monitoring</span>
+            <span class="font-label text-label-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">اقتصاد</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۳۵ مقاله</span>
+          </a>
+
+          <!-- Category 4 -->
+          <a href="#cat-health" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change text-center">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">favorite</span>
+            <span class="font-label text-label-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">سلامت</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۲۹ مقاله</span>
+          </a>
+
+          <!-- Category 5 -->
+          <a href="#cat-art" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change text-center">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">palette</span>
+            <span class="font-label text-label-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">هنر</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۴۱ مقاله</span>
+          </a>
+
+          <!-- Category 6 -->
+          <a href="#cat-travel" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change text-center">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">explore</span>
+            <span class="font-label text-label-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">سفر</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۲۴ مقاله</span>
+          </a>
+
+          <!-- Category 7 -->
+          <a href="#cat-science" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change text-center">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">science</span>
+            <span class="font-label text-label-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">علم</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۵۳ مقاله</span>
+          </a>
+
+          <!-- Category 8 -->
+          <a href="#cat-lifestyle" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-xs hover:border-light-primary transition-colors duration-state-change text-center">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">coffee</span>
+            <span class="font-label text-label-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">سبک زندگی</span>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۳۷ مقاله</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="max-w-[1200px] mx-auto px-page-margin">
+        <hr class="border-light-outline-variant">
+      </div>
+
+      <!-- 6. Authors Row (5 circular author avatars with name and role) -->
+      <section id="authors" aria-labelledby="authors-heading" class="max-w-[1200px] mx-auto px-page-margin py-section">
+        <div class="flex items-baseline justify-between mb-gutter-xl">
+          <h2 id="authors-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+            نویسندگان و همکاران تحریریه
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-lg">
+          <!-- Author 1 -->
+          <a href="#author-1" class="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKisQWf8QQilaizDi83-2Fk_0t_t52pRLxs8G43v79rTRCYpYgXh1cZ0Vw5Pz4t9WSSfTQhKwqeeiYxH7Tdf7fmnVVmzTVtcQ2FWivrmpEdF6IveOnQnAG4FT71mJokeE-4sEYKbjdOw1eoiJL81NUHGnjfQg3-WDpAGFbmOvh4V0yU7xFAhAuv3Gi-6ezLmqt1sdldeVNFTQRy1Ik3ruX0wQTsabLGlIyhlm_TBHCK68" alt="مهسا رضایی" class="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-md">مهسا رضایی</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">سردبیر فرهنگ و هنر</span>
+            </div>
+          </a>
+
+          <!-- Author 2 -->
+          <a href="#author-2" class="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBn_H6cWvDSFXeZvu7HDiJ-Dt8ZfG-8ikn-DSJyiQFdkfxRHsgj9Hmr-kLZl7yhuevMU9gXenHKaumWAarEbaox4Up_3aag1r1FSZfQT0Xk9OhSzyDynDU1vvlXe7f9DbGSngIClBMTM_PTFjE0Oz3cZCvVeyCMky-h_yM1nWRHgMoS7l9VbvuTJJXhV2YhnzNMQdjothgwOtILCZG9zY_MqQviI3RKidXZasZI9JCvMqs" alt="امیرحسین نادری" class="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-md">امیرحسین نادری</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">دبیر بخش فناوری</span>
+            </div>
+          </a>
+
+          <!-- Author 3 -->
+          <a href="#author-3" class="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLtRQ02CSIsWZC79vUy7phXjWky_stvXztMMrzK7fBLqzqIGCi3btWVlFl5pORJh2D2KvfeFXnE77I0OgeDz38eXgnbyi_5mP0w2dzvhzkNgC2SaahHSuacgn2l45HqNYSrX2HOncgIx7JNEH6VZrvhFtu8Sa8MIurn6fjcBwVfjAixH3htLl9MHm390PeDKPE8jdlbJPXBS9cZwM8NtZrTZEvT1gHMRYrs24oJrqFPQ" alt="دکتر بهرام فرهادی" class="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-md">دکتر بهرام فرهادی</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">پژوهشگر و نویسنده علمی</span>
+            </div>
+          </a>
+
+          <!-- Author 4 -->
+          <a href="#author-4" class="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCW3oZPmnAg-9IfslSj_0TL-CL-8Ut-XLuP9qRrMISmuq5XXleuEXCOYHEUUOGZ8AMMJZ--ipXONuxWR2ow6Ba6gIoEcyHu-cyImVU8_kKK7-OmTlLixEmj8LkO60LvxeMp_tDZJcsi4zeXocC1Y1zK62ER1MNAC0cqv34DDj_xfzBiGlUlei1Vz2bQIFcTDtv_r7cdYz1AdNLH3F2fxXrlTS-alELaY3PilwMBTfGGis" alt="نگار شریفی" class="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-md">نگار شریفی</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">منتقد معماری و سفر</span>
+            </div>
+          </a>
+
+          <!-- Author 5 -->
+          <a href="#author-5" class="group flex flex-col items-center text-center gap-gutter-sm p-gutter-md rounded-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUg_DqR3nyWe0qhpotLUdXRmEk4or9LX_IYpKKbWgkBhSbcEB2IdXr6XujtvVn1ykT29uMVxorkYcanIuhbTxh5sBXgoNPIR86W1zSzK5anc_AVi57yAt-Ilu3nCdV9VpfG5AyHRxLc56t4OJtjWXGpDa4VLJFVF1k-BxkmiRuDcVvbCZNTss8_K07QZhMjqN7JP03Wc82HLbaoIh6I6uAjvO1XEhgHh9Uh-5pby5ioIA" alt="کیوان مقصودی" class="w-24 h-24 rounded-full object-cover border border-light-outline-variant group-hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-md">کیوان مقصودی</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">تحلیل‌گر اقتصاد و صنعت</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 7. Newsletter Box -->
+      <section aria-labelledby="newsletter-heading" class="max-w-[1200px] mx-auto px-page-margin pb-section">
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-[0_2px_12px_rgba(17,17,17,0.04)] p-gutter-xl md:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <h2 id="newsletter-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              عضویت در خبرنامه
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              هر پنج‌شنبه، گزیده‌ای از مهم‌ترین مقالات تحلیلی، گزارش‌های ویژه و معرفی شماره‌های تازه مجله نمونه را در صندوق ایمیل خود دریافت کنید.
+            </p>
+          </div>
+
+          <form class="w-full lg:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm" onsubmit="event.preventDefault();">
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center sm:w-80">
+              <span class="sr-only font-label text-label-md" data-design-text-token="label-md">نشانی ایمیل</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute right-3.5 pointer-events-none">mail</span>
+              <input type="email" required placeholder="ایمیل خود را وارد کنید..." inputmode="email" class="w-full rounded-md border border-light-outline-variant bg-light-surface pr-10 pl-gutter-md py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-opacity duration-state-change ease-state-change shrink-0">
+              <span data-design-text-token="label-lg">عضویت</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-10 border-b border-light-outline-variant">
+          <!-- Column 1: About -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+              <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">مجله نمونه</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              نشریه مستقل دیجیتال با تمرکز بر روزنامه‌نگاری تحلیلی در حوزه‌های فناوری، فرهنگ معاصر، علم و اقتصاد خلاق.
+            </p>
+          </div>
+
+          <!-- Column 2: Quick Links -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">دسترسی سریع</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant">
+              <li><a href="#home" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">صفحه اصلی</a></li>
+              <li><a href="#articles" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">آرشیو مقالات</a></li>
+              <li><a href="#issues" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">شماره‌های مجله</a></li>
+              <li><a href="#authors" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">هیئت تحریریه</a></li>
+              <li><a href="#about" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">درباره ما و تماس</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Categories -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">دسته‌بندی‌ها</h3>
+            <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs font-body text-body-md text-light-on-surface-variant">
+              <li><a href="#cat-tech" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">فناوری</a></li>
+              <li><a href="#cat-culture" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">فرهنگ</a></li>
+              <li><a href="#cat-economy" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">اقتصاد</a></li>
+              <li><a href="#cat-health" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">سلامت</a></li>
+              <li><a href="#cat-art" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">هنر</a></li>
+              <li><a href="#cat-travel" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">سفر</a></li>
+              <li><a href="#cat-science" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">علم</a></li>
+              <li><a href="#cat-lifestyle" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">سبک زندگی</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Social Links -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">شبکه‌های اجتماعی</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant">
+              <li><a href="#telegram" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">تلگرام مجله نمونه</a></li>
+              <li><a href="#instagram" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">اینستاگرام</a></li>
+              <li><a href="#linkedin" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">لینکدین</a></li>
+              <li><a href="#rss" class="hover:text-light-primary transition-colors duration-state-change" data-design-text-token="body-md">خوراک RSS</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-light-on-surface-variant font-label text-label-md">
+          <p data-design-text-token="label-md">© ۱۴۰۵ مجله نمونه. تمامی حقوق برای این نشریه محفوظ است.</p>
+          <p data-design-text-token="label-md">طراحی و انتشار در تهران</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

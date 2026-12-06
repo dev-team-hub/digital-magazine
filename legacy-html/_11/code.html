@@ -1,0 +1,380 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطالعه آنلاین شماره ۱۲ — مجله نمونه</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C2410C',
+        'light-primary': '#C2410C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFEDE8',
+        'light-on-primary-container': '#832600',
+        'light-secondary': '#59413A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F3F1',
+        'light-on-secondary-container': '#2F312F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#111111',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#5E5F5D',
+        'light-outline': '#777775',
+        'light-outline-variant': '#E3E2E0',
+        'light-inverse-surface': '#1A1C1A',
+        'light-inverse-on-surface': '#FAF9F6',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#832600',
+        'dark-on-primary-container': '#FFDBD0',
+        'dark-secondary': '#E1BFB5',
+        'dark-on-secondary': '#412B24',
+        'dark-secondary-container': '#292A29',
+        'dark-on-secondary-container': '#E3E2E0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2E0',
+        'dark-on-surface-variant': '#ABABA9',
+        'dark-outline': '#91918E',
+        'dark-outline-variant': '#2F312F',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#1A1C1A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'article-body': ['18px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'article-body-mobile': ['17px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Minimal Dark-Neutral Top Toolbar (#1A1C1A) -->
+    <header class="h-14 bg-light-inverse-surface text-light-inverse-on-surface border-b border-dark-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md shrink-0 z-30">
+      <!-- Right in RTL: Sidebar Toggle + Back Button with Issue Title -->
+      <div class="flex items-center gap-gutter-md">
+        <button id="toggle-sidebar-btn" type="button" aria-label="نمایش یا پنهان‌کردن فهرست صفحات" aria-expanded="true" onclick="toggleSidebar()" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-light-inverse-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">view_sidebar</span>
+        </button>
+
+        <div class="h-5 w-px bg-dark-outline-variant" aria-hidden="true"></div>
+
+        <a href="#issue-12" class="inline-flex items-center gap-gutter-sm text-light-inverse-on-surface hover:text-dark-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          <span class="font-headline text-label-lg tabular-nums" data-design-text-token="label-lg">شماره ۱۲ — آذر ۱۴۰۵</span>
+        </a>
+      </div>
+
+      <!-- Center: Page Indicator with Input -->
+      <div class="flex items-center gap-gutter-sm font-label text-label-md text-dark-on-surface-variant tabular-nums">
+        <span data-design-text-token="label-md">صفحه</span>
+        <input type="text" inputmode="numeric" value="۳" aria-label="شماره صفحه فعلی" class="w-12 text-center rounded-sm border border-dark-outline-variant bg-dark-surface-container-low text-light-inverse-on-surface py-1 px-1.5 font-label text-label-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        <span data-design-text-token="label-md">از ۸۴</span>
+      </div>
+
+      <!-- Left in RTL: Zoom, Fit-Width, Fullscreen & Download -->
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" aria-label="کوچک‌نمایی" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-light-inverse-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">zoom_out</span>
+        </button>
+
+        <span class="font-label text-label-md text-light-inverse-on-surface px-1.5 tabular-nums hidden sm:inline" data-design-text-token="label-md">۱۰۰٪</span>
+
+        <button type="button" aria-label="بزرگ‌نمایی" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-light-inverse-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">zoom_in</span>
+        </button>
+
+        <button type="button" aria-label="تطبیق با عرض صفحه" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-light-inverse-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fit_screen</span>
+        </button>
+
+        <div class="h-5 w-px bg-dark-outline-variant mx-1" aria-hidden="true"></div>
+
+        <button type="button" aria-label="تمام‌صفحه" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-light-inverse-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fullscreen</span>
+        </button>
+
+        <a href="#download-pdf" class="mr-1 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span>
+          <span class="hidden sm:inline" data-design-text-token="label-md">دانلود PDF</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- 2. Main Reader Workspace -->
+    <div class="flex-1 flex items-stretch overflow-hidden">
+
+      <!-- Collapsible Thumbnail Sidebar (Right in RTL) -->
+      <aside id="thumbnail-sidebar" aria-label="تصاویر کوچک صفحات" class="w-52 bg-light-surface-container-low border-l border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md shrink-0 overflow-y-auto">
+        <div class="flex items-center justify-between pb-gutter-xs border-b border-light-outline-variant">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">صفحات شماره ۱۲</span>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۸۴ صفحه</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Thumb 1 (Cover) -->
+          <button type="button" class="group flex flex-col items-center gap-1.5 text-center">
+            <div class="w-28 aspect-[3/4] rounded-sm overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest group-hover:border-light-primary transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAg4quXWmtDeynsTG_KXKUHuLptq8texvlX188j3wuhM0cLc1xxRXJSB4M2k3NqnCG9QIEJGjy6Cbo5eo7vhHT7a_iD3f9r3Wcme4CN2aCbZQ3HKz2WQE8885VxGoBg_VPwc9DiEXz0mIg4jTD6XSMrhvN8IB81kPqq-I9cedwDCAgsOp-1nutcseyVleX-Hu5KvsSj8PDQL2p43jI039rGiwrvvxLAOhHCPBUV53wKCN7yyOMbkzipNOuIhA" alt="صفحه ۱ — جلد" class="w-full h-full object-cover">
+            </div>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۱ (جلد)</span>
+          </button>
+
+          <!-- Thumb 2 -->
+          <button type="button" class="group flex flex-col items-center gap-1.5 text-center">
+            <div class="w-28 aspect-[3/4] rounded-sm overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest p-2.5 flex flex-col justify-between text-right group-hover:border-light-primary transition-colors duration-state-change">
+              <div class="h-1.5 w-10 bg-light-surface-container-highest rounded-full"></div>
+              <div class="flex flex-col gap-1">
+                <div class="h-1 w-full bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-5/6 bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-4/6 bg-light-surface-container-high rounded-full"></div>
+              </div>
+              <div class="h-10 w-full bg-light-surface-container rounded-sm"></div>
+            </div>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۲</span>
+          </button>
+
+          <!-- Thumb 3 (Active / Current Page) -->
+          <button type="button" aria-current="page" class="group flex flex-col items-center gap-1.5 text-center">
+            <div class="w-28 aspect-[3/4] rounded-sm overflow-hidden border-2 border-light-primary ring-2 ring-light-primary/20 bg-light-surface-container-lowest p-2 flex flex-col justify-between">
+              <div class="h-12 w-full rounded-sm overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZToYfqaRPRy0SyrAUJjw3caoIPuDUKuJaw80kvvPeTLRKkjEHSjAo0A7BepdJLk9Cnd8fgMVIhonJnRseQz0J4RvTFp5RSgiS6tByp9c7aR3JNPYnS9a-4XPpwRf18kf5EDWcaWPQq_IVwQ0n0NHZCwlhj9W2FZN-0x3sWMkcTMoSYli8umSYDsIK_89unBql9fzAjvxbDotuzEcgYjoAfaIm9g9oTb2UW-fRuvXpt4e_AfGUSw" alt="صفحه ۳" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="h-1.5 w-3/4 bg-light-on-surface rounded-full"></div>
+                <div class="h-1 w-full bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-5/6 bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-4/6 bg-light-surface-container-high rounded-full"></div>
+              </div>
+            </div>
+            <span class="font-label text-label-md text-light-primary font-semibold tabular-nums" data-design-text-token="label-md">۳</span>
+          </button>
+
+          <!-- Thumb 4 (Paired in spread) -->
+          <button type="button" class="group flex flex-col items-center gap-1.5 text-center">
+            <div class="w-28 aspect-[3/4] rounded-sm overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest p-2 flex flex-col justify-between group-hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-1">
+                <div class="h-1 w-full bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-11/12 bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-5/6 bg-light-surface-container-high rounded-full"></div>
+              </div>
+              <div class="h-14 w-full rounded-sm overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6LSfLSBZ8EbMQ7EI2AZdjhTcHuVP8H_emxbATiHxGsfxYvFULpXi_TOgK2AgtcU0StgV9ckt8XXSqx1f9OPJBQ4G71hUjEnH5VnwQFmUkLS6IUtt5ZVyNCShnQxIN1tF9-WcIOjAviM-SUrM0g4Rfc3ByFDigoEmqRiUQvhGadsQ9-z02WXvimfb2VAvmvuy0PDPJ-K62dDZjNo-iTeHbdNawuFKbSUmQmf-jFHBzBFyTSW6desFyTUxS-8Aa1DCA_Q" alt="صفحه ۴" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۴</span>
+          </button>
+
+          <!-- Thumb 5 -->
+          <button type="button" class="group flex flex-col items-center gap-1.5 text-center">
+            <div class="w-28 aspect-[3/4] rounded-sm overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest p-2.5 flex flex-col justify-between group-hover:border-light-primary transition-colors duration-state-change">
+              <div class="h-2 w-12 bg-light-primary-container rounded-full"></div>
+              <div class="flex flex-col gap-1">
+                <div class="h-1 w-full bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-full bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-4/5 bg-light-surface-container-high rounded-full"></div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="h-1 w-full bg-light-surface-container-high rounded-full"></div>
+                <div class="h-1 w-3/4 bg-light-surface-container-high rounded-full"></div>
+              </div>
+            </div>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">۵</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Spread Viewport -->
+      <main class="flex-1 relative flex items-center justify-center p-gutter-xl overflow-auto">
+
+        <!-- Previous Page Button (Right side in RTL -> chevron_right) -->
+        <button type="button" aria-label="صفحه قبلی" class="hidden sm:inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-lowest border border-light-outline-variant shadow-[0_4px_16px_rgba(17,17,17,0.08)] text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change shrink-0 ml-gutter-lg">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chevron_right</span>
+        </button>
+
+        <!-- Two-Page Magazine Spread (Right Page = 3, Left Page = 4) -->
+        <div class="w-full max-w-[920px] grid grid-cols-1 md:grid-cols-2 bg-light-surface-container-lowest rounded-sm border border-light-outline-variant shadow-[0_18px_48px_rgba(17,17,17,0.12)] overflow-hidden">
+
+          <!-- Right Page (Page 3 in RTL) -->
+          <section aria-label="صفحه ۳ مجله" class="p-gutter-xl md:p-10 flex flex-col justify-between gap-gutter-md border-b md:border-b-0 md:border-l border-light-outline-variant min-h-[620px]">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md border-b border-light-outline-variant pb-2">
+                <span data-design-text-token="label-md">پرونده ویژه • فرهنگ و معماری</span>
+                <span class="text-light-primary" data-design-text-token="label-md">مجله نمونه</span>
+              </div>
+
+              <div class="aspect-[16/10] w-full rounded-sm overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZToYfqaRPRy0SyrAUJjw3caoIPuDUKuJaw80kvvPeTLRKkjEHSjAo0A7BepdJLk9Cnd8fgMVIhonJnRseQz0J4RvTFp5RSgiS6tByp9c7aR3JNPYnS9a-4XPpwRf18kf5EDWcaWPQq_IVwQ0n0NHZCwlhj9W2FZN-0x3sWMkcTMoSYli8umSYDsIK_89unBql9fzAjvxbDotuzEcgYjoAfaIm9g9oTb2UW-fRuvXpt4e_AfGUSw" alt="نمای معماری مدرن با سنگ تراورتن" class="w-full h-full object-cover">
+              </div>
+
+              <h1 class="font-headline text-headline-md text-light-on-surface text-balance pt-1" data-design-text-token="headline-md">
+                بازخوانی فضای شهری تهران؛ از معماری آجری تا موزه‌های معاصر
+              </h1>
+
+              <p class="font-body text-body-md text-light-on-surface text-pretty leading-relaxed" data-design-text-token="body-md">
+                در دهه‌های اخیر، سیمای شهر تهران بیش از هر زمان دیگری دستخوش دگرگونی‌های شتابان شده است. میان انبوه برج‌های شیشه‌ای و بزرگراه‌های پرترافیک، جریان تازه‌ای در معماری معاصر ایران شکل گرفته که می‌کوشد با بازگشت به مصالح بومی، نسبت میان انسان، نور طبیعی و سکوت شهری را بازتعریف کند.
+              </p>
+
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty leading-relaxed" data-design-text-token="body-md">
+                آجر و سنگ تراورتن برای سده‌ها مصالح اصلی معماری فلات ایران بوده‌اند، اما در معماری معاصر کاربرد آن‌ها از یک لایه تزیینی صرف فراتر رفته و به بخشی از سازه و هویت اقلیمی بنا تبدیل شده است.
+              </p>
+            </div>
+
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between font-label text-label-md text-light-on-surface-variant tabular-nums">
+              <span data-design-text-token="label-md">مهسا رضایی</span>
+              <span data-design-text-token="label-md">۳</span>
+            </div>
+          </section>
+
+          <!-- Left Page (Page 4 in RTL) -->
+          <section aria-label="صفحه ۴ مجله" class="p-gutter-xl md:p-10 flex flex-col justify-between gap-gutter-md min-h-[620px]">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between text-light-on-surface-variant font-label text-label-md border-b border-light-outline-variant pb-2">
+                <span data-design-text-token="label-md">شماره ۱۲ • آذر ۱۴۰۵</span>
+                <span data-design-text-token="label-md">معماری و شهر</span>
+              </div>
+
+              <h2 class="font-headline text-headline-sm text-light-on-surface text-balance" data-design-text-token="headline-sm">
+                احیای حیاط مرکزی در موزه‌ها و گالری‌های شهری
+              </h2>
+
+              <p class="font-body text-body-md text-light-on-surface text-pretty leading-relaxed" data-design-text-token="body-md">
+                یکی از شاخص‌ترین الگوهای طراحی در مراکز فرهنگی تازه تأسیس تهران، بازخوانی حیاط مرکزی به مثابه یک آستانه میان هیاهوی خیابان و آرامش فضای نمایشگاهی است. بازدیدکننده پیش از ورود به سالن‌های اصلی، از دالانی نیمه‌سایه عبور می‌کند و در فضایی باز با حوضی کم‌عمق مکث می‌کند.
+              </p>
+
+              <blockquote class="pr-gutter-md border-r-4 border-light-primary bg-light-surface-container-low rounded-l-sm py-gutter-sm pl-gutter-sm">
+                <p class="font-headline text-body-lg text-light-on-surface font-semibold text-pretty" data-design-text-token="body-lg">
+                  «معماری ماندگار زمانی شکل می‌گیرد که مصالح بومی نه برای تقلید از گذشته، بلکه برای پاسخ به نیازهای زیستی انسان امروز به کار گرفته شوند.»
+                </p>
+              </blockquote>
+
+              <div class="aspect-[16/10] w-full rounded-sm overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6LSfLSBZ8EbMQ7EI2AZdjhTcHuVP8H_emxbATiHxGsfxYvFULpXi_TOgK2AgtcU0StgV9ckt8XXSqx1f9OPJBQ4G71hUjEnH5VnwQFmUkLS6IUtt5ZVyNCShnQxIN1tF9-WcIOjAviM-SUrM0g4Rfc3ByFDigoEmqRiUQvhGadsQ9-z02WXvimfb2VAvmvuy0PDPJ-K62dDZjNo-iTeHbdNawuFKbSUmQmf-jFHBzBFyTSW6desFyTUxS-8Aa1DCA_Q" alt="حیاط مرکزی معاصر با دیوارهای آجری" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between font-label text-label-md text-light-on-surface-variant tabular-nums">
+              <span data-design-text-token="label-md">۴</span>
+              <span data-design-text-token="label-md">مجله نمونه</span>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Next Page Button (Left side in RTL -> chevron_left) -->
+        <button type="button" aria-label="صفحه بعدی" class="hidden sm:inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-surface-container-lowest border border-light-outline-variant shadow-[0_4px_16px_rgba(17,17,17,0.08)] text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change shrink-0 mr-gutter-lg">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chevron_left</span>
+        </button>
+
+      </main>
+    </div>
+
+    <!-- 3. Bottom Slim Progress Bar -->
+    <footer aria-label="پیشرفت مطالعه" class="bg-light-surface-container-lowest border-t border-light-outline-variant shrink-0">
+      <div class="h-1 w-full bg-light-surface-container-high">
+        <div class="h-full bg-light-primary" style="width: 14%;" aria-hidden="true"></div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleSidebar() {
+      var sidebar = document.getElementById('thumbnail-sidebar');
+      var btn = document.getElementById('toggle-sidebar-btn');
+      if (!sidebar || !btn) return;
+      var isHidden = sidebar.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+    }
+  </script>
+
+
+</body></html>
